@@ -1,0 +1,20 @@
+- id: q079-015-moses-and-pharaoh
+  quran: "79:15-26"
+  title: Moses sent to Pharaoh at the sacred valley; Pharaoh claims to be "your lord most high"
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Exodus 3:4-5
+    - corpus: tanakh
+      ref: Exodus 5:1-2
+    - corpus: tanakh
+      ref: Ezekiel 29:3
+  note: >
+    The call at "the sacred valley of Ṭuwā" matches the burning-bush scene (holy
+    ground, Exod 3:5), and the confrontation with Pharaoh follows Exodus 5. Pharaoh's
+    self-deification ("I am your lord most high", 79:24; cf. 28:38) is not stated in
+    Exodus but appears in Ezekiel 29:3 ("My river is my own, and I have made it for
+    myself") and was developed in rabbinic midrash (e.g. Exodus Rabbah), which
+    is later than the Quran.
+  scholarship: [speyer1931, reynolds2018]

@@ -1,0 +1,20 @@
+# Chronological orderings of the 114 surahs.
+#
+# egyptian: the revelation order printed in the 1924 Cairo (King Fuad / Egyptian
+#   standard) edition, itself based on traditional Muslim reports (Ibn ʿAbbās via
+#   ʿAṭāʾ / al-Jaʿbarī lists). Values taken from the `quran-meta` package
+#   (surahOrder, Hafs) and cross-checked against Wikipedia's surah table.
+#
+# noldeke: Theodor Nöldeke, Geschichte des Qorāns (1860; 2nd ed. revised by
+#   F. Schwally, 1909), the standard Western critical ordering. It groups surahs
+#   into four periods (Early, Middle and Late Meccan, Medinan). Values cross-checked
+#   against Wikipedia's "List of chapters in the Quran" table.
+#
+# Both are surah-level orderings. Neither dates individual verses, and many surahs
+# are composite. Treat the order as a rough relative chronology, not a fact.
+noldeke_periods:
+  meccan_1: [96, 74, 111, 106, 108, 104, 107, 102, 105, 92, 90, 94, 93, 97, 86, 91, 80, 68, 87, 95, 103, 85, 73, 101, 99, 82, 81, 53, 84, 100, 79, 77, 78, 88, 89, 75, 83, 69, 51, 52, 56, 70, 55, 112, 109, 113, 114, 1]
+  meccan_2: [54, 37, 71, 76, 44, 50, 20, 26, 15, 19, 38, 36, 43, 72, 67, 23, 21, 25, 17, 27, 18]
+  meccan_3: [32, 41, 45, 16, 30, 11, 14, 12, 40, 28, 39, 29, 31, 42, 10, 34, 35, 7, 46, 6, 13]
+  medinan: [2, 98, 64, 62, 8, 47, 3, 61, 57, 4, 65, 59, 33, 63, 24, 58, 22, 48, 66, 60, 110, 49, 9, 5]
+egyptian_order: [96, 68, 73, 74, 1, 111, 81, 87, 92, 89, 93, 94, 103, 100, 108, 102, 107, 109, 105, 113, 114, 112, 53, 80, 97, 91, 85, 95, 106, 101, 75, 104, 77, 50, 90, 86, 54, 38, 7, 72, 36, 25, 35, 19, 20, 56, 26, 27, 28, 17, 10, 11, 12, 15, 6, 37, 31, 34, 39, 40, 41, 42, 43, 44, 45, 46, 51, 88, 18, 16, 71, 14, 21, 23, 32, 52, 67, 69, 70, 78, 79, 82, 84, 30, 29, 83, 2, 8, 3, 33, 60, 4, 99, 57, 47, 13, 55, 76, 65, 98, 59, 24, 22, 63, 58, 49, 66, 64, 61, 62, 48, 5, 9, 110]

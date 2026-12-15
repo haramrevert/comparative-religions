@@ -1,0 +1,13 @@
+- id: q068-048-companion-of-the-fish
+  quran: "68:48-50"
+  title: Jonah, "the companion of the fish", called out in distress
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Jonah 2:1-2
+  note: >
+    The earliest Quranic allusion to Jonah assumes the hearers already know the
+    story of the prophet swallowed by the fish who cries to God from it. Fuller
+    retellings come at 21:87-88 and 37:139-148.
+  scholarship: [speyer1931, reynolds2018]

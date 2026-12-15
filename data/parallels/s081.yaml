@@ -1,0 +1,18 @@
+- id: q081-001-sun-folded-stars-fall
+  quran: "81:1-3"
+  title: Cosmic collapse at the end of days (sun darkened, stars fall)
+  type: motif
+  confidence: medium
+  sources:
+    - corpus: new_testament
+      ref: Matthew 24:29
+    - corpus: tanakh
+      ref: Isaiah 13:10
+    - corpus: tanakh
+      ref: Isaiah 34:4
+  note: >
+    The early Meccan "when the sun is wrapped up, when the stars fall" catalogues
+    (81:1-14, 82:1-5, 84:1-5) use the stock imagery of Jewish and Christian
+    apocalyptic. The images are standard across the genre, so this shows shared
+    late-antique apocalyptic vocabulary, not a single source text.
+  scholarship: [neuwirth2010, sinai2017]

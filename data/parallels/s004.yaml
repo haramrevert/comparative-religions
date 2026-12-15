@@ -1,0 +1,115 @@
+- id: q004-023-forbidden-marriages
+  quran: "4:23"
+  title: Forbidden degrees of marriage, including "two sisters together"
+  type: legal
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Leviticus 18:6-18
+  note: >
+    The list (mothers, daughters, sisters, aunts, nieces, mothers-in-law,
+    step-daughters, daughters-in-law, two sisters at once) overlaps heavily with
+    the Levitical incest laws, including the distinctive ban on marrying two sisters
+    simultaneously (Lev 18:18). Zellentin traces the Quranic version through
+    Christian (Didascalia, Syro-Roman) legal culture. It adds milk-kinship.
+  scholarship: [zellentin2013, reynolds2018]
+- id: q004-043-dry-ablution
+  quran: "4:43"
+  title: If you find no water, perform tayammum with clean earth
+  type: legal
+  confidence: medium
+  sources:
+    - corpus: bavli
+      ref: Berakhot 15a
+      quote: '"he wipes his hands with earth, a rock, or a sliver of wood."'
+      quote_kind: verbatim
+      translation: William Davidson Edition (Sefaria)
+      url: https://www.sefaria.org/Berakhot.15a
+  note: >
+    Purification with earth when water is unavailable has a rabbinic counterpart
+    for hand-washing before prayer. The Quranic rite is a substitute for full
+    ablution, so the match is in principle rather than in detail. Geiger listed it.
+    Also 5:6.
+  scholarship: [geiger1833, zellentin2013, reynolds2018]
+- id: q004-155-crucifixion-denied
+  quran: "4:155-158"
+  title: '"They did not kill him, nor did they crucify him, but it was made to appear so to them"'
+  type: polemic
+  confidence: medium
+  sources:
+    - corpus: patristic
+      ref: Irenaeus, Against Heresies 1.24.4 (on Basilides)
+      quote: >
+        Basilides taught that Christ did not suffer; Simon of Cyrene was crucified in
+        his place, transformed to look like him, while Jesus stood by and laughed.
+      quote_kind: paraphrase
+      url: https://www.newadvent.org/fathers/0103124.htm
+      date_note: Irenaeus c. 180 CE
+    - corpus: gnostic
+      ref: Second Treatise of the Great Seth (NHC VII,2) 55-56
+      quote: It was another who drank the gall and vinegar, another on whom they placed the crown of thorns; Christ was laughing above.
+      quote_kind: paraphrase
+  note: >
+    The "substitution" reading of shubbiha lahum matches docetic and Gnostic
+    Christologies (Basilides, Second Treatise of the Great Seth, Apocalypse of
+    Peter). Lawson and Reynolds point out that the verse may rather deny that the
+    Jews were the true agents of his death, in line with Quranic usage elsewhere
+    (3:55 "I will take you"; 5:117 "when You took me"), and the substitution
+    reading is exegetical. Medium: the docetic parallel is real, but which reading
+    is the Quran's own remains contested.
+  scholarship: [lawson2009, reynolds2009, reynolds2018]
+- id: q004-156-calumny-against-mary
+  quran: "4:156"
+  title: The Jews' "great slander against Mary"
+  type: polemic
+  confidence: medium
+  sources:
+    - corpus: patristic
+      ref: Origen, Against Celsus 1.28-32
+      quote: Celsus's Jew says Mary was turned out by her husband as an adulteress and bore Jesus to a soldier named Panthera.
+      quote_kind: paraphrase
+      url: https://www.newadvent.org/fathers/04161.htm
+      date_note: Celsus c. 175 CE, quoted by Origen c. 248 CE
+  note: >
+    Jewish polemic accusing Mary of illegitimacy is attested before Islam (Celsus,
+    the "ben Pandera" passages of the Talmud and Tosefta). Later it was collected in
+    the Toledot Yeshu. The Quran defends Mary against it.
+  scholarship: [reynolds2018]
+- id: q004-160-good-things-forbidden-as-punishment
+  quran: "4:160-161"
+  title: Good things made unlawful to the Jews because of their wrongdoing
+  type: polemic
+  confidence: medium
+  sources:
+    - corpus: syriac_christian
+      ref: Didascalia Apostolorum 26
+      quote: >
+        After the golden calf, God bound Israel with the "second legislation"
+        (deuterōsis): the burdensome ritual laws, sacrifices and purity rules imposed
+        as punishment, from which Christ freed believers.
+      quote_kind: paraphrase
+      translation: after R.H. Connolly (1929)
+      date_note: Didascalia 3rd c. CE (Greek), Syriac version 4th c.
+  note: >
+    The idea that parts of the Torah's dietary and ritual law were a punishment, not
+    an original good, is the Didascalia's "second legislation" theology. Zellentin
+    argues the Quran's legal culture shares this framework. Compare 6:146, 3:93,
+    3:50 (Jesus makes lawful some of what was forbidden).
+  scholarship: [zellentin2013, reynolds2018]
+- id: q004-171-word-and-spirit-not-three
+  quran: "4:171"
+  title: Jesus "the Messiah, Messenger of God, His Word cast to Mary and a spirit from Him; do not say 'Three'"
+  type: polemic
+  confidence: high
+  sources:
+    - corpus: new_testament
+      ref: John 1:1
+    - corpus: new_testament
+      ref: John 1:14
+    - corpus: new_testament
+      ref: Matthew 28:19
+  note: >
+    The Quran adopts the Johannine titles Word (kalima, cf. Syriac melltā) and
+    Spirit, while rejecting the Trinity ("three") and divine sonship. A direct
+    engagement with Christian theology, not a borrowing of narrative.
+  scholarship: [reynolds2018, sinai2017]

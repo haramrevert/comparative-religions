@@ -1,0 +1,21 @@
+- id: q010-090-pharaoh-repents-body-saved
+  quran: "10:90-92"
+  title: Drowning Pharaoh declares belief; "today We will save you in your body as a sign"
+  type: extra_biblical
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: Exodus 14:28
+    - corpus: pirkei_de_rabbi_eliezer
+      ref: Pirkei de-Rabbi Eliezer 43
+      quote: '"In the same terms of speech in which he sinned, he repented, as it is said "Who is like thee, O Lord, among the mighty?"" ... "The Holy One, blessed be He, delivered him from amongst the dead." ... "He went and ruled in Nineveh."'
+      quote_kind: excerpt
+      translation: Gerald Friedlander, 1916 (Sefaria)
+      url: https://www.sefaria.org/Pirkei_DeRabbi_Eliezer.43
+  note: >
+    Exodus says none of the pursuers survived. Pharaoh's last-minute confession and
+    his being "saved" appear in Pirkei de-Rabbi Eliezer. PRE was compiled in the Islamic period, so the shared
+    tradition is clear but the direction of influence is not. The Quran rejects the
+    repentance as too late and turns the "saving" into the preservation of his
+    corpse.
+  scholarship: [geiger1833, speyer1931, reynolds2018]

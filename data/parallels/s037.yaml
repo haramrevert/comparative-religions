@@ -1,0 +1,66 @@
+- id: q037-083-abraham-smashes-idols-furnace
+  quran: "37:83-98"
+  title: Abraham strikes the idols and is thrown into a fire
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: genesis_rabbah
+      ref: Genesis Rabbah 38:13
+      quote: '"He arose, took a club in his hand, shattered all the idols, and placed the club in the hand of the largest among them." ... "They took him and cast him into the fire."'
+      quote_kind: excerpt
+      translation: The Sefaria Midrash Rabbah, 2022
+      url: https://www.sefaria.org/Bereshit_Rabbah.38.13
+  note: >
+    Genesis has no idol-smashing and no fire. Both come from Jewish exegesis of "Ur
+    of the Chaldees" (ur = "fire"), already attested in Jubilees 12 and the
+    Apocalypse of Abraham 1-8 and fully developed in Genesis Rabbah. Abraham's
+    feigned illness ("I am sick", 37:89) is a Quranic addition. The fullest Quranic
+    version is 21:51-70.
+  scholarship: [geiger1833, speyer1931, lowin2006, reynolds2018]
+- id: q037-100-binding-of-the-son
+  quran: "37:100-111"
+  title: The sacrifice of Abraham's son, ransomed with "a great sacrifice"
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 22:1-14
+  note: >
+    The test, the son's submission, the call from heaven and the substitute
+    sacrifice (Gen 22:13, the ram) correspond to the Aqedah. The Quran does not name
+    the son. Isaac is announced only afterwards (37:112), which later Muslim exegesis
+    used to argue for Ishmael. The son's willing consent ("do as you are commanded",
+    37:102) matches Jewish and Christian elaborations in which Isaac consents
+    (Targum Neofiti Gen 22:10, Josephus Ant. 1.232).
+  scholarship: [speyer1931, reynolds2018]
+- id: q037-123-elijah-and-baal
+  quran: "37:123-132"
+  title: Elijah rebukes his people for worshipping Baal
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: 1 Kings 18:21
+  note: >
+    Ilyās calls his people away from "Baʿl" (37:125), the only time the Quran names
+    the god. The source is the Carmel contest in 1 Kings 18. The Quran keeps the name
+    and the message and drops the miracle.
+  scholarship: [speyer1931, reynolds2018]
+- id: q037-139-jonah-swallowed-gourd
+  quran: "37:139-148"
+  title: Jonah flees on a ship, lots are cast, he is swallowed, cast out, shaded by a gourd, sent to 100,000
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Jonah 1:3-17
+    - corpus: tanakh
+      ref: Jonah 4:6
+    - corpus: tanakh
+      ref: Jonah 4:11
+  note: >
+    Every element is from the Book of Jonah: flight by ship, casting lots, the fish,
+    being thrown up on land, the gourd plant (Arabic yaqṭīn), the people of a city
+    numbering "100,000 or more" (Jonah 4:11: "more than 120,000"). The Quran places
+    the plant after his release rather than during his sulk outside Nineveh.
+  scholarship: [speyer1931, reynolds2018]

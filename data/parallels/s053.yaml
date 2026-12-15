@@ -1,0 +1,18 @@
+- id: q053-036-scrolls-of-moses-no-bearer
+  quran: "53:36-41"
+  title: '"Scrolls of Moses and Abraham": no one bears another''s burden'
+  type: explicit_citation
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: Deuteronomy 24:16
+    - corpus: tanakh
+      ref: Ezekiel 18:20
+  note: >
+    The Quran says this principle is found "in the scrolls of Moses and of Abraham".
+    The Torah of Moses does state individual liability (Deut 24:16), and Ezekiel 18
+    makes it a theological principle. The idea is general enough that the match is
+    not proof of textual dependence, and no "scrolls of Abraham" are known (the
+    Testament or Apocalypse of Abraham are sometimes suggested). The same formula
+    recurs at 6:164, 17:15, 35:18 and 39:7.
+  scholarship: [reynolds2018, sinai2017]

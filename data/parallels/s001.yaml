@@ -1,0 +1,15 @@
+- id: q001-001-fatiha-lords-prayer
+  quran: "1:1-7"
+  title: Al-Fatiha as a community prayer comparable to the Lord's Prayer
+  type: motif
+  confidence: low
+  sources:
+    - corpus: new_testament
+      ref: Matthew 6:9-13
+  note: >
+    Both are short communal prayers: praise of God, mention of his kingship or
+    judgment, a petition for guidance or deliverance. The comparison is often made,
+    but the shared elements are generic to Jewish and Christian liturgy (compare also
+    the Amidah and Kaddish). There is no verbal dependence. Included because the
+    claim is common, graded low.
+  scholarship: [neuwirth2010, reynolds2018]

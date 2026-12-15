@@ -1,0 +1,17 @@
+- id: q050-038-no-weariness-after-creation
+  quran: "50:38"
+  title: God created in six days and "no weariness touched Us"
+  type: polemic
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 2:2-3
+    - corpus: tanakh
+      ref: Exodus 31:17
+  note: >
+    The six days come from Genesis 1. The denial of fatigue answers the Sabbath
+    rest of Genesis 2:2-3 and especially Exodus 31:17 ("he rested, and was
+    refreshed", Hebrew wa-yinnafash). This is a pointed correction of the biblical
+    account. Isaiah 40:28 ("he doesn't faint, neither is he weary") already said
+    the same, so the polemic is inner-biblical too.
+  scholarship: [geiger1833, reynolds2018]

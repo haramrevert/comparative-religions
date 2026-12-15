@@ -1,0 +1,104 @@
+# Source corpora. `dating` is the scholarly consensus range for the text as we have
+# it. `pre_islamic` says whether the text, in the form quoted, predates the Quran
+# (c. 610-632 CE):
+#   yes       - clearly earlier
+#   disputed  - date contested, or core traditions older than the final redaction
+#   no        - final form is later than the Quran; cited only as evidence of a
+#               tradition that may be older, or that may itself echo the Quran
+tanakh:
+  title: Hebrew Bible (Tanakh / Old Testament)
+  group: Hebrew Bible
+  dating: c. 8th-2nd c. BCE
+  pre_islamic: yes
+  translation: World English Bible (public domain)
+new_testament:
+  title: New Testament
+  group: New Testament
+  dating: c. 50-120 CE
+  pre_islamic: yes
+  translation: World English Bible (public domain)
+mishnah:
+  title: Mishnah
+  group: Rabbinic literature
+  dating: redacted c. 200 CE
+  pre_islamic: yes
+  translation: William Davidson / Koren-Steinsaltz (Sefaria)
+bavli:
+  title: Babylonian Talmud (Bavli)
+  group: Rabbinic literature
+  dating: redacted c. 500-600 CE (with later saboraic additions)
+  pre_islamic: yes
+  translation: William Davidson / Koren-Steinsaltz (Sefaria)
+yerushalmi:
+  title: Jerusalem Talmud (Yerushalmi)
+  group: Rabbinic literature
+  dating: c. 400 CE
+  pre_islamic: yes
+genesis_rabbah:
+  title: Genesis Rabbah (Bereshit Rabbah)
+  group: Rabbinic literature
+  dating: c. 400-450 CE
+  pre_islamic: yes
+  translation: The Sefaria Midrash Rabbah, 2022
+exodus_rabbah:
+  title: Exodus Rabbah (Shemot Rabbah)
+  group: Rabbinic literature
+  dating: c. 10th-12th c. CE (part I may contain older material)
+  pre_islamic: no
+tanhuma:
+  title: Midrash Tanhuma
+  group: Rabbinic literature
+  dating: c. 5th-9th c. CE; final redactions post-date the Quran
+  pre_islamic: disputed
+pirkei_de_rabbi_eliezer:
+  title: Pirkei de-Rabbi Eliezer
+  group: Rabbinic literature
+  dating: c. 8th-9th c. CE (written in the Islamic period; knows Islamic material)
+  pre_islamic: no
+  translation: Gerald Friedlander, 1916 (Sefaria)
+targum:
+  title: Targumim (Aramaic translations)
+  group: Rabbinic literature
+  dating: Onqelos c. 2nd-4th c. CE; Targum Sheni to Esther c. 7th-8th c. CE (disputed)
+  pre_islamic: disputed
+ot_pseudepigrapha:
+  title: Old Testament Pseudepigrapha (1 Enoch, Jubilees, Life of Adam and Eve, Apocalypse of Abraham, Testament of Abraham, 2 Enoch, 4 Baruch)
+  group: Jewish & Christian pseudepigrapha
+  dating: c. 3rd c. BCE - 5th c. CE depending on the work
+  pre_islamic: yes
+nt_apocrypha:
+  title: New Testament Apocrypha (Protoevangelium of James, Infancy Gospel of Thomas, Gospel of Pseudo-Matthew, Arabic/Syriac Infancy Gospel)
+  group: Christian apocrypha
+  dating: Protoevangelium & Infancy Thomas c. 150-200 CE; Pseudo-Matthew c. 600-625 CE (Latin); Arabic Infancy Gospel's Syriac Vorlage c. 5th-6th c., Arabic text later
+  pre_islamic: yes
+  translation: Ante-Nicene Fathers vol. 8, ed. A. Roberts & J. Donaldson, 1886 (public domain; New Advent)
+syriac_christian:
+  title: Syriac Christian literature (Jacob of Serugh, Ephrem, Cave of Treasures, Syriac Alexander Legend, Didascalia)
+  group: Syriac Christian
+  dating: c. 3rd-7th c. CE depending on the work
+  pre_islamic: yes
+gnostic:
+  title: Gnostic & heterodox Christian texts (Nag Hammadi; Basilides as reported by Irenaeus)
+  group: Christian apocrypha
+  dating: c. 2nd-4th c. CE
+  pre_islamic: yes
+greco_roman:
+  title: Greek & Hellenistic literature (Alexander Romance, Josephus)
+  group: Other Near Eastern
+  dating: Josephus c. 75-94 CE; Alexander Romance (Pseudo-Callisthenes) c. 3rd c. CE, Syriac version c. 6th-7th c.
+  pre_islamic: yes
+mesopotamian:
+  title: Mesopotamian literature (Epic of Gilgamesh)
+  group: Other Near Eastern
+  dating: Standard Babylonian version c. 1200 BCE
+  pre_islamic: yes
+deuterocanon:
+  title: Deuterocanonical books / Apocrypha (Tobit, Wisdom, Sirach)
+  group: Hebrew Bible
+  dating: c. 3rd-1st c. BCE
+  pre_islamic: yes
+patristic:
+  title: Church Fathers, creeds and their opponents (Irenaeus, Origen/Celsus, Epiphanius, Nicene Creed)
+  group: Christian apocrypha
+  dating: c. 2nd-5th c. CE
+  pre_islamic: yes

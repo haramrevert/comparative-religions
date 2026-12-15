@@ -1,0 +1,21 @@
+- id: q024-031-women-cover-themselves
+  quran: "24:31"
+  title: Believing women to draw their head-coverings over their bosoms and not display their adornment
+  type: legal
+  confidence: low
+  sources:
+    - corpus: new_testament
+      ref: 1 Corinthians 11:5-6
+    - corpus: syriac_christian
+      ref: Didascalia Apostolorum 3
+      quote: >
+        A believing woman should not adorn herself to please other men; in the street
+        she should cover her head with her veil, so that her beauty is hidden.
+      quote_kind: paraphrase
+      translation: after R.H. Connolly (1929)
+  note: >
+    Head-covering and modesty rules for women are shared with Pauline and later
+    Christian church orders. Zellentin compares the Didascalia's dress code. Female
+    veiling was widespread across the late-antique Near East (Byzantine, Sasanian,
+    Jewish), so low confidence for any textual dependence.
+  scholarship: [zellentin2013, reynolds2018]
