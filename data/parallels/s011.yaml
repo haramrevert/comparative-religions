@@ -1,0 +1,109 @@
+- id: q011-037-noah-builds-ark-mocked
+  quran: "11:37-41"
+  title: Noah builds the ark while his people mock him; "the oven boiled"; pairs of every kind board
+  type: extra_biblical
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: Genesis 6:14-22
+    - corpus: tanakh
+      ref: Genesis 7:11
+    - corpus: bavli
+      ref: Sanhedrin 108b
+      quote: '"With hot semen they sinned, and with hot water they were punished."'
+      quote_kind: verbatim
+      translation: William Davidson Edition (Sefaria)
+      url: https://www.sefaria.org/Sanhedrin.108b
+  note: >
+    The building of the ark and the pairs of animals follow Genesis 6-7. The mockery
+    of Noah's contemporaries is a rabbinic and Christian elaboration (Sanhedrin 108b,
+    Genesis Rabbah 30:7). "The oven (tannūr) boiled" (11:40, 23:27) is obscure.
+    Geiger and Speyer connected it to the rabbinic claim that the flood waters were
+    boiling hot (Sanhedrin 108b; Rosh Hashanah 12a). Medium confidence for that
+    detail.
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q011-042-noahs-son-drowns
+  quran: "11:42-47"
+  title: Noah's son refuses to board, takes refuge on a mountain and drowns
+  type: narrative
+  confidence: low
+  sources:
+    - corpus: tanakh
+      ref: Genesis 9:20-27
+  note: >
+    In Genesis all three sons of Noah are saved. The unbelieving son has no direct
+    biblical source. Commentators compare Ham, the son cursed after the flood (Gen
+    9:20-27), and the Quran's own theme that kinship does not save (also Noah's wife,
+    66:10). Listed as a Quranic departure from the biblical story.
+  scholarship: [speyer1931, reynolds2018]
+- id: q011-044-ark-rests-on-judi
+  quran: "11:44"
+  title: The ark comes to rest on al-Judi
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 8:4
+    - corpus: targum
+      ref: Targum Onqelos, Genesis 8:4
+      quote: The ark rested "on the mountains of Qardu" (Aramaic ṭūrē qardū), where the Hebrew has "the mountains of Ararat".
+      quote_kind: paraphrase
+      url: https://www.sefaria.org/Onkelos_Genesis.8.4
+      date_note: Onqelos c. 2nd-4th c. CE; the Syriac Peshitta has the same reading
+    - corpus: greco_roman
+      ref: Josephus, Antiquities 1.93
+      quote: Citing Berossus, Josephus reports that remains of the ark are still shown "in Armenia, at the mountain of the Cordyaeans".
+      quote_kind: paraphrase
+  note: >
+    The Quran does not say Ararat. Al-Jūdī corresponds to the Aramaic and Syriac
+    tradition (Targum Onqelos, the Peshitta, Ephrem) that placed the landing in the
+    Qardu/Gordyene mountains of Kurdistan, where Syriac Christians venerated
+    Mount Qardu (Jebel Judi) as the ark's resting place. This shows the Quran's
+    Noah story came through the Aramaic and Syriac tradition, not the Hebrew text.
+  scholarship: [speyer1931, reynolds2018, witztum2011]
+- id: q011-069-guests-do-not-eat
+  quran: "11:69-73"
+  title: Abraham's guests do not touch the roasted calf; his wife laughs at the news of Isaac and Jacob
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 18:8-15
+    - corpus: bavli
+      ref: Bava Metzia 86b
+      quote: '"Rather, say that they merely appeared as though they ate and drank."'
+      quote_kind: verbatim
+      translation: William Davidson Edition (Sefaria)
+      url: https://www.sefaria.org/Bava_Metzia.86b
+    - corpus: greco_roman
+      ref: Josephus, Antiquities 1.197
+      quote: The angels "made a show" of eating, out of courtesy to Abraham.
+      quote_kind: paraphrase
+    - corpus: deuterocanon
+      ref: Tobit 12:19
+      quote: 'The angel Raphael: "All these days I appeared to you, but I did not eat or drink; you saw a vision."'
+      quote_kind: paraphrase
+  note: >
+    In Genesis 18:8 the visitors do eat. Jewish interpreters were troubled by angels
+    eating and said they only seemed to (Josephus, Philo, the Talmud, Genesis Rabbah
+    48:14). The Quran goes with the exegetical tradition against the biblical
+    text: "their hands did not reach it". Sarah's laughter (Gen 18:12) is kept but
+    placed before the announcement.
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q011-077-lot-and-sodom
+  quran: "11:77-83"
+  title: Lot's guests, the men of the city, Lot offers his daughters, the city overturned and stoned; his wife left behind
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 19:1-11
+    - corpus: tanakh
+      ref: Genesis 19:24-26
+  note: >
+    The visitors, the crowd at the door, Lot offering "my daughters, they are purer
+    for you", the escape by night, the warning not to look back, the destruction of
+    the wife and the city "turned upside down" (Hebrew hafakh, Arabic jaʿalnā
+    ʿāliyahā sāfilahā) all follow Genesis 19. "Stones of baked clay" replaces
+    brimstone.
+  scholarship: [speyer1931, reynolds2018]

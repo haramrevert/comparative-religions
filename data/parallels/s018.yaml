@@ -1,0 +1,106 @@
+- id: q018-009-companions-of-the-cave
+  quran: "18:9-26"
+  title: Youths flee persecution, sleep in a cave for centuries, wake and send one to buy food with old coins
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: syriac_christian
+      ref: Jacob of Serugh, Homily on the Sleepers of Ephesus
+      quote: >
+        Young men of Ephesus refuse to sacrifice to idols under the emperor Decius, hide
+        in a cave and are sealed in. They fall asleep and wake under Theodosius II,
+        believing a day has passed. One goes into the city to buy bread; his ancient
+        coins give them away, and their waking is taken as proof of the resurrection.
+      quote_kind: paraphrase
+      date_note: Jacob of Serugh d. 521 CE; the legend also in Greek, Latin (Gregory of Tours) and other Syriac versions
+  note: >
+    The Seven Sleepers of Ephesus was one of the most popular Christian legends of
+    late antiquity. The Quran shares the persecuted believing youths, the cave, the
+    sealed entrance, the long sleep, the coin sent to town to buy food, and the
+    lesson about resurrection (18:21). It even mentions the debate over their number
+    (18:22), reflecting different versions of the legend. Griffith argues the Quran
+    deliberately retells this Syriac legend. "309 years" (18:25) is a Quranic figure
+    (300 solar ≈ 309 lunar years); Christian versions give c. 372 years or less.
+  scholarship: [griffith2008, witztum2011, reynolds2018, tisdall1905]
+- id: q018-060-moses-servant-fish
+  quran: "18:60-64"
+  title: Moses and his servant seek the "meeting of the two seas"; their fish comes alive and escapes into the water
+  type: extra_biblical
+  confidence: medium
+  sources:
+    - corpus: greco_roman
+      ref: Alexander Romance (Pseudo-Callisthenes), Recension β 2.39
+      quote: >
+        On Alexander's journey to the land of darkness, his cook Andreas washes a dried
+        (salted) fish in a spring; it comes to life and swims away. The cook has
+        found the water of life, but Alexander misses it.
+      quote_kind: paraphrase
+      date_note: Greek Romance c. 3rd c. CE; the fish episode is in later recensions and the Syriac version (c. 6th-7th c.)
+    - corpus: mesopotamian
+      ref: Epic of Gilgamesh, Tablet XI
+      quote: >
+        Gilgamesh seeks the immortal Utnapishtim "at the mouth of the rivers", obtains
+        a plant of rejuvenation, and loses it to a snake while he bathes in a pool.
+      quote_kind: paraphrase
+  note: >
+    The journey to "the junction of the two seas" (majmaʿ al-baḥrayn), the
+    forgetful servant and the fish that revives and escapes match the Alexander
+    Romance's fish-and-water-of-life episode. Gilgamesh, who seeks immortal
+    Utnapishtim "at the mouth of the rivers", is a more distant ancestor. Wensinck
+    (followed by Wheeler) saw the Alexander legend as the base of the Quranic story.
+    Moses replaces Alexander. Medium because the Quranic version is allusive and the
+    exact recension that circulated is uncertain.
+  scholarship: [wheeler1998, vanbladel2008, reynolds2018]
+- id: q018-065-moses-and-the-wise-servant
+  quran: "18:65-82"
+  title: Moses follows a wise servant of God whose strange acts (boat, boy, wall) are later explained
+  type: motif
+  confidence: low
+  sources:
+    - corpus: bavli
+      ref: Taanit 21a; Berakhot 60b (Nahum Ish Gamzu, Rabbi Akiva)
+      quote: >
+        "This too is for the good" (gam zu le-tova) and "all that the Merciful One does,
+        He does for good": stories in which apparent misfortunes turn out to be
+        providential.
+      quote_kind: paraphrase
+      url: https://www.sefaria.org/Berakhot.60b
+  note: >
+    The closest Jewish parallel, the tale of Rabbi Joshua ben Levi accompanying Elijah,
+    who does inexplicable things later explained, survives only in Nissim of
+    Kairouan (11th c.). It is post-Quranic and may derive from Islamic sources, so
+    it is not listed as a source. Earlier rabbinic material shares only the theme
+    of hidden providence. The figure later called al-Khiḍr is often compared to
+    Elijah and to the immortal of the Alexander and Gilgamesh traditions.
+  scholarship: [wheeler1998, reynolds2018]
+- id: q018-083-dhul-qarnayn
+  quran: "18:83-98"
+  title: Dhu l-Qarnayn ("the two-horned") travels to the setting and rising sun and builds an iron-and-brass barrier against Gog and Magog
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: syriac_christian
+      ref: Syriac Alexander Legend (Neshana d-Aleksandros)
+      quote: >
+        Alexander, to whom God "made horns grow" on his head, travels to the place
+        where the sun sets in the foul-smelling sea and to where it rises. At a
+        mountain pass he builds a gate of bronze and iron to shut in the Huns, Gog and
+        Magog, and God prophesies that it will be opened at the end of time.
+      quote_kind: paraphrase
+      translation: after E.A.W. Budge, The History of Alexander the Great (1889)
+      date_note: dated c. 629-630 CE by Nöldeke and Reinink; Tesei argues for an earlier 6th-c. core
+    - corpus: greco_roman
+      ref: Josephus, Jewish War 7.7.4 (7.244-245)
+      quote: Alexander shut the passage through which the Alans/Scythians came with iron gates.
+      quote_kind: paraphrase
+  note: >
+    The two horns, the journeys to the sun's setting and rising, the sun setting in a
+    murky spring (18:86, ʿayn ḥamiʾa, cf. the Legend's fetid sea), the
+    iron-and-brass barrier, Gog and Magog, and the prophecy of the barrier crumbling
+    at the end (18:98) are all in the Syriac Legend. Van Bladel argues the parallel
+    is so close that the Quran depends on the Legend or something very like it. If the
+    Legend was composed c. 630, it is later than the traditional Meccan date of
+    Surah 18. Then either the passage is a later addition, or the Legend preserves
+    older tradition (Tesei), or both draw on a common source. Klar has argued the parallels are
+    overstated. The Alexander identification goes back to early Muslim exegesis.
+  scholarship: [vanbladel2008, tesei2023, reynolds2018]

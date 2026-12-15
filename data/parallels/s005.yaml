@@ -1,0 +1,186 @@
+- id: q005-003-forbidden-foods-strangled
+  quran: "5:3"
+  title: Forbidden carrion, blood, swine, what is dedicated to other than God, and "the strangled"
+  type: legal
+  confidence: high
+  sources:
+    - corpus: new_testament
+      ref: Acts 15:28-29
+    - corpus: tanakh
+      ref: Leviticus 17:10-14
+    - corpus: tanakh
+      ref: Leviticus 11:7
+  note: >
+    The Quran's core food prohibitions (also 2:173, 6:145, 16:115) match the
+    Apostolic Decree imposed on gentile Christians in Acts 15: things sacrificed to
+    idols, blood, things strangled (Arabic al-munkhaniqa). That is the minimal
+    "Noahide-style" law for gentiles, not the full Torah. Zellentin and Crone argue
+    this shows the Quran sharing a Jewish-Christian or Didascalia-type legal culture.
+  scholarship: [zellentin2013, crone2016, reynolds2018]
+- id: q005-012-twelve-chieftains
+  quran: "5:12"
+  title: God took Israel's covenant and raised twelve chieftains (nuqabāʾ) among them
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Numbers 13:1-3
+    - corpus: tanakh
+      ref: Numbers 1:4-16
+  note: >
+    The twelve tribal leaders (Num 1:4-16) and the twelve spies (Num 13), who lead
+    into the episode of 5:20-26.
+  scholarship: [speyer1931, reynolds2018]
+- id: q005-020-refusal-to-enter-holy-land
+  quran: "5:20-26"
+  title: Israel refuses to enter the holy land for fear of giants; two God-fearing men urge them on; forty years of wandering
+  type: close_wording
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Numbers 13:31-33
+    - corpus: tanakh
+      ref: Numbers 14:6-9
+    - corpus: tanakh
+      ref: Numbers 14:33-34
+  note: >
+    The "mighty people" in the land, the two men (Joshua and Caleb) who say "enter
+    upon them through the gate", the people's refusal ("go, you and your Lord, and
+    fight") and the forty years "wandering in the land" (yatīhūna) follow
+    Numbers 13-14 closely.
+  scholarship: [speyer1931, reynolds2018]
+- id: q005-027-cain-and-abel
+  quran: "5:27-30"
+  title: The two sons of Adam offer sacrifices; one is accepted; the other kills him; "if you stretch your hand to kill me, I will not"
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 4:3-8
+    - corpus: targum
+      ref: Targum Neofiti, Genesis 4:8
+      quote: >
+        In the field Cain and Abel argue: Cain says there is no judgment and no judge,
+        and that the world is not governed by mercy; Abel affirms them; then Cain kills
+        him.
+      quote_kind: paraphrase
+      date_note: Neofiti c. 3rd-4th c. CE (dating debated); the Palestinian Targums all fill the gap in Gen 4:8
+  note: >
+    The Hebrew of Gen 4:8 has a gap: "Cain said to Abel his brother ..." with no
+    words given. The Palestinian Targums fill it with a dialogue. The Quran
+    likewise supplies a speech for Abel, though different words (pious
+    non-resistance). The unnamed "two sons of Adam" and the acceptance of one
+    offering follow Genesis.
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q005-031-raven-teaches-burial
+  quran: "5:31"
+  title: God sends a raven scratching the ground to show the killer how to bury his brother
+  type: extra_biblical
+  confidence: medium
+  sources:
+    - corpus: pirkei_de_rabbi_eliezer
+      ref: Pirkei de-Rabbi Eliezer 21
+      quote: '"A raven (came), one of its fellow birds was dead (at its side). (The raven) said: I will teach this man what to do." "It took its fellow and dug in the earth, hid it and buried it before them."'
+      quote_kind: excerpt
+      translation: Gerald Friedlander, 1916 (Sefaria)
+      url: https://www.sefaria.org/Pirkei_DeRabbi_Eliezer.21
+      date_note: PRE c. 8th-9th c. CE; Tanhuma (Bereshit 10) has a version with Adam and Eve and birds
+  note: >
+    Genesis has no burial. The raven burying a fellow bird to teach burial is a
+    Jewish legend, in which it is Adam (not Cain) who learns from the raven. Geiger
+    took the rabbinic version as the source. Since PRE is post-Quranic, the
+    earliest datable form of the legend matters. The story's presence in the
+    Tanhuma tradition and its awkward Quranic placement (the raven arrives after
+    the murder, without explanation) suggest an older Jewish story.
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q005-032-whoever-kills-a-soul
+  quran: "5:32"
+  title: '"We decreed for the Children of Israel that whoever kills a soul ... it is as if he had killed all mankind"'
+  type: explicit_citation
+  confidence: high
+  sources:
+    - corpus: mishnah
+      ref: Mishnah Sanhedrin 4:5
+      quote: '"anyone who destroys one soul from the Jewish people, the verse ascribes him blame as if he destroyed an entire world" ... "anyone who sustains one soul from the Jewish people, the verse ascribes him credit as if he sustained an entire world."'
+      quote_kind: excerpt
+      translation: William Davidson Edition (Sefaria)
+      url: https://www.sefaria.org/Mishnah_Sanhedrin.4.5
+  note: >
+    The Quran says this was "decreed for the Children of Israel", and then quotes,
+    nearly verbatim, a Mishnah, not the Bible. In the Mishnah the saying explains
+    why Adam was created alone, right after Cain's murder of Abel is discussed (the
+    "bloods" of Gen 4:10). The Quran places it right after its Cain and Abel story,
+    which strongly suggests dependence on the rabbinic context. Manuscripts of the
+    Mishnah vary between "one soul" and "one soul from Israel". The Quran's
+    universal form matches the variant without "from Israel".
+  scholarship: [geiger1833, reynolds2018, sinai2017]
+- id: q005-045-eye-for-an-eye
+  quran: "5:45"
+  title: '"We prescribed for them in it (the Torah): a life for a life, an eye for an eye, a nose for a nose, an ear for an ear, a tooth for a tooth, and wounds equal for equal"'
+  type: explicit_citation
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Exodus 21:23-25
+    - corpus: tanakh
+      ref: Leviticus 24:19-20
+    - corpus: tanakh
+      ref: Deuteronomy 19:21
+  note: >
+    An explicit and accurate citation of the lex talionis from the Torah. The
+    Quran's "whoever forgoes it as charity, it is an expiation for him" softens
+    it, in the direction of both rabbinic monetary compensation and Matthew 5:38-39.
+  scholarship: [geiger1833, zellentin2013, reynolds2018]
+- id: q005-110-miracles-of-jesus
+  quran: "5:110"
+  title: Jesus spoke in the cradle, made clay birds, healed the blind and leper, raised the dead
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: nt_apocrypha
+      ref: Infancy Gospel of Thomas 2
+      quote: '"And Jesus clapped His hands, and cried out to the sparrows, and said to them: Off you go!"'
+      quote_kind: excerpt
+      translation: Ante-Nicene Fathers vol. 8 (New Advent)
+      url: https://www.newadvent.org/fathers/0846.htm
+    - corpus: new_testament
+      ref: Luke 7:22
+  note: >
+    See 3:46 and 3:49. Canonical and apocryphal miracles side by side.
+  scholarship: [mourad2008, reynolds2018]
+- id: q005-112-table-from-heaven
+  quran: "5:112-115"
+  title: The disciples ask Jesus for a table (māʾida) sent down from heaven
+  type: motif
+  confidence: low
+  sources:
+    - corpus: tanakh
+      ref: Psalm 78:19-20
+    - corpus: new_testament
+      ref: John 6:30-35
+    - corpus: new_testament
+      ref: Acts 10:10-13
+  note: >
+    Proposed backgrounds: Israel's taunt "can God prepare a table in the
+    wilderness?" (Ps 78:19), the feeding miracles and bread-from-heaven discourse
+    (John 6), the Last Supper/Eucharist, and Peter's vision of a sheet let down from
+    heaven (Acts 10). The word māʾida is from Ethiopic (Christian) usage for the
+    Eucharistic table. No single source.
+  scholarship: [reynolds2018, elbadawi2014]
+- id: q005-116-jesus-and-mary-as-gods
+  quran: "5:116"
+  title: '"Did you say to the people: Take me and my mother as two gods besides God?"'
+  type: polemic
+  confidence: low
+  sources:
+    - corpus: patristic
+      ref: Epiphanius, Panarion 78-79 (Collyridians)
+      quote: Epiphanius attacks a sect of women in Arabia who offered bread-cakes (kollyris) to Mary as to a goddess.
+      quote_kind: paraphrase
+      date_note: Epiphanius c. 375 CE
+  note: >
+    No mainstream Christian doctrine makes Mary a member of the Trinity. Explanations
+    include the Collyridians (located by Epiphanius in Arabia), the Theotokos cult,
+    or deliberate Quranic hyperbole against Marian devotion. Low confidence for any
+    specific source.
+  scholarship: [reynolds2018, crone2016]

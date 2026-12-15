@@ -1,0 +1,58 @@
+- id: q006-074-abraham-star-moon-sun
+  quran: "6:74-79"
+  title: Abraham rejects his father's idols, then the star, the moon and the sun as gods, turning to their Creator
+  type: extra_biblical
+  confidence: medium
+  sources:
+    - corpus: ot_pseudepigrapha
+      ref: Apocalypse of Abraham 7
+      quote: >
+        Abraham reasons that fire is not god, since water quenches it; nor water, since
+        earth absorbs it; nor the sun, since night and clouds darken it; nor the moon
+        and stars, since they too are dimmed. God is the one who made them all.
+      quote_kind: paraphrase
+      date_note: Apocalypse of Abraham c. 70-150 CE (survives in Old Slavonic)
+    - corpus: ot_pseudepigrapha
+      ref: Jubilees 12:16-18
+      quote: Abram sits up at night watching the stars to predict the rains, and then realises that all signs of the stars and moon are in the hand of the Lord.
+      quote_kind: paraphrase
+  note: >
+    Abraham discovering monotheism by reasoning from the heavenly bodies is a Jewish
+    Hellenistic theme (also Philo, Josephus Ant. 1.155-156, Genesis Rabbah 39:1). The
+    Quran's sequence (star, moon, sun, each "setting") is close to the Apocalypse of
+    Abraham's elimination argument. Later Jewish versions (Midrash ha-Gadol, Maʿaseh
+    Avraham) are post-Quranic and closer still, so the direction there is uncertain.
+  scholarship: [geiger1833, speyer1931, lowin2006, reynolds2018]
+- id: q006-146-jewish-dietary-prohibitions
+  quran: "6:146"
+  title: Forbidden to the Jews, "every animal with undivided hoof" and the fat of cattle and sheep except on backs and entrails
+  type: legal
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Leviticus 11:3-7
+    - corpus: tanakh
+      ref: Leviticus 7:23-25
+    - corpus: tanakh
+      ref: Leviticus 3:9-11
+  note: >
+    An accurate summary of Torah food law: animals without split hooves (Lev 11) and
+    the ḥelev fat of oxen and sheep (Lev 7:23), with the exceptions corresponding to
+    rabbinic distinctions about permitted fat. The Quran presents these laws as
+    punishment for Jewish wrongdoing (see 4:160).
+  scholarship: [geiger1833, zellentin2013, reynolds2018]
+- id: q006-151-commandments-list
+  quran: "6:151-153"
+  title: '"Come, I will recite what your Lord has forbidden": a decalogue-like list followed by "We gave Moses the Book"'
+  type: motif
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: Exodus 20:3-17
+  note: >
+    No associates, kindness to parents, do not kill children, do not approach
+    indecency, do not kill, do not take the orphan's wealth, full measure, just
+    testimony. Immediately afterwards comes "Then We gave Moses the Book" (6:154).
+    Like 17:22-39, it evokes the Decalogue in content and setting rather than
+    quoting it.
+  scholarship: [sinai2017, reynolds2018]

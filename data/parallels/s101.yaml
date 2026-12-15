@@ -1,0 +1,23 @@
+- id: q101-006-scales-of-deeds
+  quran: "101:6-9"
+  title: Deeds weighed on scales at the judgment
+  type: motif
+  confidence: medium
+  sources:
+    - corpus: ot_pseudepigrapha
+      ref: Testament of Abraham (Rec. A) 12-13
+      quote: >
+        Abraham sees, between two gates, an angel holding a balance and weighing
+        souls, while another angel records their righteous deeds and sins. A soul whose
+        deeds balance exactly is held back in an intermediate state.
+      quote_kind: paraphrase
+      date_note: Testament of Abraham c. 1st-2nd c. CE (Christian transmission)
+    - corpus: tanakh
+      ref: Daniel 5:27
+  note: >
+    The heavy-or-light scales of deeds (also 7:8-9, 21:47, 23:102-103) have their
+    closest pre-Islamic narrative form in the Testament of Abraham. Ancient
+    Egyptian weighing of the heart is a more distant analogue. Psychostasia was a
+    common late-antique image (it is also Zoroastrian, though the Pahlavi texts are
+    post-Islamic), so medium confidence.
+  scholarship: [reynolds2018, tisdall1905]

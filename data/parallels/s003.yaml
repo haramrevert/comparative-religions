@@ -1,0 +1,152 @@
+- id: q003-035-mary-dedicated-raised-in-temple
+  quran: "3:35-37"
+  title: The wife of ʿImran vows her unborn child to God; Mary raised in the sanctuary under Zechariah, receiving food from God
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: nt_apocrypha
+      ref: Protoevangelium of James 4; 7-8
+      quote: 'Anna: "I will bring it as a gift to the Lord my God" ... Mary in the temple "received food from the hand of an angel".'
+      quote_kind: excerpt
+      translation: Ante-Nicene Fathers vol. 8 (New Advent)
+      url: https://www.newadvent.org/fathers/0847.htm
+      date_note: Protoevangelium c. 150-200 CE; widely translated, including into Syriac
+  note: >
+    The canonical Gospels say nothing of Mary's birth or childhood. Her mother's vow,
+    the dedication of a girl to the Temple, her life in the sanctuary and her
+    miraculous feeding are the core of the Protoevangelium of James. The Quran
+    differs on names: Mary's father is ʿImrān (Amram, father of Miriam) rather than
+    Joachim. Zechariah is her guardian, while in the Protoevangelium Zechariah is
+    the high priest who arranges her betrothal.
+  scholarship: [mourad2008, reynolds2010, reynolds2018, tisdall1905]
+- id: q003-038-zechariah-sign-of-silence
+  quran: "3:38-41"
+  title: Zechariah prays in the sanctuary, is promised John, asks for a sign, cannot speak for three days
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: new_testament
+      ref: Luke 1:11-22
+  note: >
+    See 19:2-15. The annunciation "while he stood praying in the sanctuary" matches
+    Luke's Zechariah in the Temple at the altar of incense. John is to "confirm a word
+    from God", which reflects the Christian reading of John as herald of Jesus.
+  scholarship: [mourad2008, reynolds2018]
+- id: q003-042-angels-announce-to-mary
+  quran: "3:42-47"
+  title: '"God has chosen you above the women of the worlds"; a son, the Messiah, a Word from God'
+  type: close_wording
+  confidence: high
+  sources:
+    - corpus: new_testament
+      ref: Luke 1:28-35
+    - corpus: new_testament
+      ref: Luke 1:42
+  note: >
+    The angelic greeting ("favoured one", "blessed are you among women") and the
+    annunciation of a son, with Mary's question "how, when no man has touched me?",
+    track Luke 1. The titles "Messiah" and "a Word (kalima) from Him" are
+    Christian Christological titles taken over. The Quran rejects their
+    divinising sense (4:171).
+  scholarship: [mourad2008, reynolds2018]
+- id: q003-044-lots-for-mary
+  quran: "3:44"
+  title: They "cast their pens (lots)" to decide which of them should take charge of Mary
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: nt_apocrypha
+      ref: Protoevangelium of James 9
+      quote: The widowers each bring a rod to the priest; "a dove came out of the rod, and flew upon Joseph's head", and Joseph is chosen as Mary's guardian.
+      quote_kind: excerpt
+      translation: Ante-Nicene Fathers vol. 8 (New Advent)
+      url: https://www.newadvent.org/fathers/0847.htm
+  note: >
+    The choosing of Mary's guardian by casting lots with rods is a distinctive
+    Protoevangelium episode (also in Pseudo-Matthew 8). The Quran's aqlām ("reeds,
+    pens") corresponds to the rods. The Quran says it was to choose her guardian
+    when she was a child, which it gives to Zechariah (3:37).
+  scholarship: [mourad2008, reynolds2018]
+- id: q003-046-speaks-in-cradle
+  quran: "3:46"
+  title: Jesus "will speak to the people in the cradle and in maturity"
+  type: extra_biblical
+  confidence: medium
+  sources:
+    - corpus: nt_apocrypha
+      ref: Arabic Infancy Gospel 1
+      quote: '"I am Jesus, the Son of God, the Logos, whom you have brought forth, as the Angel Gabriel announced to you."'
+      quote_kind: verbatim
+      translation: Ante-Nicene Fathers vol. 8 (New Advent)
+      url: https://www.newadvent.org/fathers/0806.htm
+      date_note: Arabic text post-Islamic; Syriac Vorlage probably 5th-6th c.
+  note: >
+    See 19:29-33.
+  scholarship: [mourad2008, reynolds2018]
+- id: q003-049-clay-birds-and-healings
+  quran: "3:49"
+  title: Jesus makes birds of clay and breathes life into them; heals the blind and the leper and raises the dead
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: nt_apocrypha
+      ref: Infancy Gospel of Thomas 2
+      quote: '"And Jesus clapped His hands, and cried out to the sparrows, and said to them: Off you go!" (after modelling twelve sparrows from clay on the Sabbath)'
+      quote_kind: excerpt
+      translation: Ante-Nicene Fathers vol. 8 (New Advent)
+      url: https://www.newadvent.org/fathers/0846.htm
+      date_note: Infancy Thomas c. 2nd c. CE; versions in Syriac, Ethiopic, Arabic
+    - corpus: new_testament
+      ref: Luke 7:22
+  note: >
+    The clay birds brought to life are found only in the Infancy Gospel of Thomas
+    (and its derivatives), a famous and early apocryphal miracle. The healings and
+    raising of the dead summarise the canonical Gospels (Luke 7:22; Matt 11:5). The
+    Quran adds "by God's permission" to each miracle, keeping the agency with God. 
+    Repeated at 5:110.
+  scholarship: [mourad2008, reynolds2018, tisdall1905]
+- id: q003-059-jesus-like-adam
+  quran: "3:59"
+  title: '"The likeness of Jesus with God is as that of Adam: He created him from dust"'
+  type: polemic
+  confidence: medium
+  sources:
+    - corpus: new_testament
+      ref: Romans 5:14
+    - corpus: new_testament
+      ref: 1 Corinthians 15:45-47
+  note: >
+    Paul's Adam-Christ typology ("the last Adam", "the second man from heaven") is
+    reused to the opposite effect. Both were created without a father, so a virgin
+    birth no more makes Jesus divine than Adam's creation makes Adam divine.
+    Medium because the Quranic argument is independent, though the pairing is
+    Christian.
+  scholarship: [reynolds2010, reynolds2018]
+- id: q003-093-jacobs-self-prohibition
+  quran: "3:93"
+  title: All food was lawful to Israel "except what Israel (Jacob) forbade himself"
+  type: legal
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 32:32
+  note: >
+    Jacob/Israel's self-imposed food prohibition refers to the sinew of the thigh
+    (gīd ha-nasheh), which "the children of Israel don't eat" because of his
+    wrestling injury (Gen 32:32). Tafsir explains it the same way. An exact match.
+  scholarship: [geiger1833, zellentin2013, reynolds2018]
+- id: q003-183-offering-consumed-by-fire
+  quran: "3:183"
+  title: The Jews' demand for "an offering that fire from heaven consumes" as a sign of prophethood
+  type: narrative
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: Leviticus 9:24
+    - corpus: tanakh
+      ref: 1 Kings 18:38
+  note: >
+    Divine fire consuming an offering as proof of acceptance (Lev 9:24; Elijah at
+    Carmel; also 1 Chron 21:26, 2 Chron 7:1) is biblical. The Quran answers that
+    earlier prophets came with such signs and were killed anyway.
+  scholarship: [reynolds2018]

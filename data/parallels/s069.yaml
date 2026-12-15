@@ -1,0 +1,17 @@
+- id: q069-019-book-in-right-hand
+  quran: "69:19-26"
+  title: Record books handed over at the judgment
+  type: motif
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: Daniel 7:10
+    - corpus: new_testament
+      ref: Revelation 20:12
+  note: >
+    Each person receives their written record in the right hand (saved) or the left
+    hand (damned); cf. 84:7-12 and 17:13-14. Heavenly books of deeds opened at the
+    judgment are a fixture of Jewish and Christian apocalyptic (Daniel 7:10, Rev
+    20:12, 1 Enoch 81, Mishnah Avot 2:1). The right-hand/left-hand split also echoes
+    the sheep and goats of Matthew 25:31-46.
+  scholarship: [reynolds2018, neuwirth2010]

@@ -1,0 +1,34 @@
+- id: q017-002-israel-two-corruptions
+  quran: "17:2-8"
+  title: Israel decreed to "cause corruption twice" and twice punished by invaders who enter the Temple
+  type: motif
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: 2 Kings 25:8-10
+    - corpus: new_testament
+      ref: Luke 21:20-24
+  note: >
+    Most interpreters, medieval and modern, take the two punishments to be the
+    Babylonian destruction (586 BCE) and the Roman destruction (70 CE) of the Temple
+    (masjid, 17:7). The idea that the destructions were punishment for Israel's sin
+    is a commonplace of the prophets and of Christian anti-Jewish polemic. Not a
+    single source text.
+  scholarship: [reynolds2018]
+- id: q017-022-quranic-decalogue
+  quran: "17:22-39"
+  title: A list of commandments resembling the Ten Commandments
+  type: motif
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: Exodus 20:2-17
+    - corpus: tanakh
+      ref: Deuteronomy 5:6-21
+  note: >
+    No other god, honour parents, do not kill, do not approach adultery, do not take
+    the orphan's property, give full measure: the list echoes the Decalogue and
+    Deuteronomic social law. The parallel list at 6:151-153 is introduced right
+    before mentioning the Book given to Moses (6:154). The overlap is in content and
+    form, with no verbal dependence.
+  scholarship: [sinai2017, reynolds2018]

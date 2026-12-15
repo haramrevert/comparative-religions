@@ -1,0 +1,17 @@
+- id: q048-029-seed-parable
+  quran: "48:29"
+  title: '"Their likeness in the Gospel is a seed that sends out its shoot, strengthens it, and rises on its stalk"'
+  type: explicit_citation
+  confidence: high
+  sources:
+    - corpus: new_testament
+      ref: Mark 4:26-29
+    - corpus: new_testament
+      ref: Mark 4:30-32
+  note: >
+    The Quran explicitly attributes this image to the Gospel (Injīl), and it matches
+    the parables of the growing seed ("first the blade, then the ear, then the full
+    grain") and the mustard seed. The same verse attributes a different description
+    to the Torah ("their mark is on their faces from prostration"), which has no clear
+    Torah source.
+  scholarship: [reynolds2018, elbadawi2014]

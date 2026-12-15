@@ -1,0 +1,97 @@
+- id: q021-051-abraham-breaks-idols
+  quran: "21:51-67"
+  title: Abraham breaks the idols except the biggest, then says "the biggest did it, ask them"
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: genesis_rabbah
+      ref: Genesis Rabbah 38:13
+      quote: '"He arose, took a club in his hand, shattered all the idols, and placed the club in the hand of the largest among them." ... "This big idol, who was standing among them, got up and took the club and shattered them."'
+      quote_kind: excerpt
+      translation: The Sefaria Midrash Rabbah, 2022
+      url: https://www.sefaria.org/Bereshit_Rabbah.38.13
+  note: >
+    This is the closest midrash-Quran match in the corpus. The spared largest idol, the
+    ironic blame placed on it and the reductio ("ask them, if they can speak", 21:63)
+    agree point for point with Genesis Rabbah (c. 400-450 CE). Geiger used it as a key
+    example of rabbinic aggadah reaching the Quran.
+  scholarship: [geiger1833, speyer1931, lowin2006, reynolds2018]
+- id: q021-068-fire-made-cool
+  quran: "21:68-70"
+  title: '"O fire, be coolness and safety for Abraham"'
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: genesis_rabbah
+      ref: Genesis Rabbah 38:13
+      quote: Nimrod has Abraham thrown into the fiery furnace, and God saves him from it (with the contrast of Haran, who dies in the fire).
+      quote_kind: paraphrase
+      url: https://www.sefaria.org/Bereshit_Rabbah.38.13
+    - corpus: bavli
+      ref: Pesahim 118a
+      quote: When Nimrod cast Abraham into the furnace, God himself said he would go down and save him.
+      quote_kind: paraphrase
+      url: https://www.sefaria.org/Pesachim.118a
+  note: >
+    The rescue from the furnace comes from reading "Ur (fire) of the Chaldees" (Gen
+    15:7) as the fire from which God brought Abraham out, and is already in
+    pseudo-Philo, Biblical Antiquities 6. The Quran keeps the punchline and drops
+    Nimrod's name (but see 2:258).
+  scholarship: [geiger1833, speyer1931, lowin2006, reynolds2018]
+- id: q021-079-mountains-and-birds-praise-with-david
+  quran: "21:79"
+  title: Mountains and birds made to glorify God with David
+  type: motif
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: Psalm 148:7-10
+  note: >
+    David is the psalmist (the Quran's Zabūr, 4:163, 17:55), and the Psalms summon
+    mountains and birds to praise God. The Quran turns the poetic summons into a
+    miracle of David's (also 34:10, 38:18-19).
+  scholarship: [reynolds2018]
+- id: q021-087-jonah-in-the-darkness
+  quran: "21:87-88"
+  title: Jonah calls out "in the darknesses" and is rescued
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Jonah 2:1-10
+  note: >
+    Dhū n-Nūn ("he of the fish") leaves in anger, then prays from inside the fish and
+    is delivered, as in Jonah 2. "Darknesses" corresponds to the depths of Jonah's
+    psalm.
+  scholarship: [speyer1931, reynolds2018]
+- id: q021-104-heaven-rolled-like-scroll
+  quran: "21:104"
+  title: Heaven rolled up "like a scroll is rolled for writings"
+  type: close_wording
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Isaiah 34:4
+    - corpus: new_testament
+      ref: Revelation 6:14
+  note: >
+    Isaiah's "the sky will be rolled up like a scroll", repeated in Revelation 6:14,
+    is reproduced almost exactly, including the scroll simile (sijill). A clear
+    verbal parallel.
+  scholarship: [reynolds2018, sinai2017]
+- id: q021-105-righteous-inherit-the-earth
+  quran: "21:105"
+  title: '"We wrote in the Psalms ... My righteous servants shall inherit the earth"'
+  type: explicit_citation
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Psalm 37:29
+    - corpus: new_testament
+      ref: Matthew 5:5
+  note: >
+    The clearest case of the Quran quoting a named earlier scripture
+    (compare 5:32, 5:45, 48:29). It names the Zabūr and gives an almost word-for-word rendering of Psalm
+    37:29 (Hebrew ṣaddīqīm yirshū ʾereṣ ≈ Arabic al-arḍa yarithuhā ʿibādiya
+    ṣ-ṣāliḥūn). The beatitude in Matthew 5:5 reuses the same psalm (37:11).
+  scholarship: [geiger1833, reynolds2018, sinai2017]

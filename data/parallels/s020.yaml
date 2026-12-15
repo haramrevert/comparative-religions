@@ -1,0 +1,100 @@
+- id: q020-009-burning-bush
+  quran: "20:9-16"
+  title: Moses sees a fire, is told to remove his sandals in the holy valley
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Exodus 3:1-6
+    - corpus: tanakh
+      ref: Exodus 3:14
+  note: >
+    The fire, the voice, "take off your sandals, you are in the sacred valley Ṭuwā"
+    and the self-declaration "I am God" track Exodus 3. The Quran adds that Moses
+    wanted to bring a brand from the fire for his family (also 27:7, 28:29).
+  scholarship: [speyer1931, reynolds2018]
+- id: q020-017-staff-and-white-hand
+  quran: "20:17-23"
+  title: The staff becomes a serpent; the hand comes out white
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Exodus 4:2-7
+  note: >
+    Both signs come from Exodus 4. The Quran's "white without blemish" (bayḍāʾ min
+    ghayri sūʾ) reads as a deliberate correction of the biblical "leprous as snow",
+    to avoid attributing disease to a prophet.
+  scholarship: [speyer1931, reynolds2018]
+- id: q020-025-aaron-as-spokesman
+  quran: "20:25-36"
+  title: '"Untie the knot from my tongue"; Aaron appointed as helper'
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Exodus 4:10-16
+  note: >
+    Moses' speech impediment and the appointment of Aaron as his spokesman follow
+    Exodus 4:10-16. Later Islamic exegesis explained the "knot" with the story of
+    infant Moses burning his tongue on a coal, which is also found in Exodus Rabbah
+    1:26 (post-Quranic).
+  scholarship: [speyer1931, reynolds2018]
+- id: q020-038-ark-on-the-river
+  quran: "20:38-40"
+  title: Infant Moses in a chest on the river; his sister watches; returned to his mother
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Exodus 2:3-9
+  note: >
+    The ark on the Nile, the sister who offers to find a nurse, and the return to his
+    own mother are all from Exodus 2. 20:40 also refers to Moses killing a man
+    (Exod 2:12); see 28:15.
+  scholarship: [speyer1931, reynolds2018]
+- id: q020-085-golden-calf-lowing
+  quran: "20:85-98"
+  title: The Samiri's calf, "a body that lowed"; Aaron seized by the beard
+  type: extra_biblical
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: Exodus 32:1-6
+    - corpus: tanakh
+      ref: Exodus 32:19-24
+    - corpus: tanakh
+      ref: Exodus 32:20
+    - corpus: pirkei_de_rabbi_eliezer
+      ref: Pirkei de-Rabbi Eliezer 45
+      quote: '"The calf came out lowing, and the Israelites saw it, and they went astray after it." ... "Sammael entered into it, and he was lowing to mislead Israel."'
+      quote_kind: excerpt
+      translation: Gerald Friedlander, 1916 (Sefaria)
+      url: https://www.sefaria.org/Pirkei_DeRabbi_Eliezer.45
+  note: >
+    The base story is Exodus 32, including Aaron's excuse and the calf burnt and
+    scattered (20:97; Exod 32:20). The lowing calf (also 7:148) matches rabbinic
+    tradition, but Pirkei de-Rabbi Eliezer was written in the Islamic period and
+    may depend on the Quran or on a shared older tradition. The "Sāmirī" is unexplained
+    in the Bible; proposals include a Samaritan (with the golden calves of Samaria,
+    1 Kings 12:28-29, and 20:97 "no touching" read as Samaritan purity practice) or
+    the Hebrew name Zimri. Pregill argues the Quranic version reflects Christian
+    anti-Jewish uses of the calf story.
+  scholarship: [geiger1833, speyer1931, pregill2020, reynolds2018]
+- id: q020-115-adam-tree-of-immortality
+  quran: "20:115-123"
+  title: Satan tempts Adam with "the tree of immortality"; they cover themselves with leaves
+  type: close_wording
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 3:1-7
+    - corpus: tanakh
+      ref: Genesis 3:22
+  note: >
+    The Quran collapses the two trees of Eden: Satan calls the forbidden tree "the
+    tree of eternity" (shajarat al-khuld), the tree of life of Gen 3:22 ("lest he ...
+    take also of the tree of life, and eat, and live forever"). Sewing on leaves of
+    the garden is Gen 3:7. The tempter is Satan himself, not the serpent, as in
+    Christian reading (Rev 12:9) and the Life of Adam and Eve.
+  scholarship: [speyer1931, reynolds2010, reynolds2018]

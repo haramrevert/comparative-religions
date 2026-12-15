@@ -1,0 +1,32 @@
+- id: q009-030-uzayr-son-of-god
+  quran: "9:30"
+  title: '"The Jews say ʿUzayr is the son of God"'
+  type: polemic
+  confidence: low
+  sources:
+    - corpus: ot_pseudepigrapha
+      ref: 4 Ezra 14:9
+      quote: Ezra is told he will be taken up from among men and live with God's Son and with those like him until the end of times.
+      quote_kind: paraphrase
+      date_note: 4 Ezra c. 100 CE
+  note: >
+    No known Jewish group called Ezra the son of God. Proposals: an exaggeration of
+    Ezra's veneration as restorer of the Torah; a confusion with Enoch-Metatron, the
+    "lesser YHWH" of 3 Enoch (post-Quranic in final form); or an Arabian Jewish
+    group. Low confidence for any source; recorded because it is a Quranic claim
+    about Jewish belief that lacks external support.
+  scholarship: [reynolds2018, crone2016]
+- id: q009-031-rabbis-as-lords
+  quran: "9:31"
+  title: '"They have taken their rabbis and monks as lords besides God"'
+  type: motif
+  confidence: medium
+  sources:
+    - corpus: new_testament
+      ref: Matthew 23:8-10
+  note: >
+    Jesus' warning "don't be called 'Rabbi' ... call no man on the earth your
+    father ... neither be called masters" is the closest scriptural precedent for
+    criticising deference to religious authorities. Medium: the Quranic critique may
+    be independent.
+  scholarship: [elbadawi2014, reynolds2018]

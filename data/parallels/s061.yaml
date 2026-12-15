@@ -1,0 +1,18 @@
+- id: q061-006-ahmad-paraclete
+  quran: "61:6"
+  title: Jesus announces "a messenger to come after me whose name is Ahmad"
+  type: polemic
+  confidence: low
+  sources:
+    - corpus: new_testament
+      ref: John 14:16
+    - corpus: new_testament
+      ref: John 16:7
+  note: >
+    Muslim apologetics links Aḥmad ("most praised") to the Johannine Paraclete by
+    reading Greek paraklētos as periklytos ("renowned"). There is no manuscript
+    support for periklytos. The Syriac Palestinian lectionary's mnaḥḥemānā
+    ("comforter") was linked to Muhammad by Ibn Isḥāq. The Quranic claim is a
+    reception of the Paraclete promise, not a quotation. Graded low as textual
+    parallel.
+  scholarship: [reynolds2018, elbadawi2014]

@@ -1,0 +1,21 @@
+- id: q047-015-rivers-of-paradise
+  quran: "47:15"
+  title: Paradise with rivers of water, milk, wine and honey
+  type: extra_biblical
+  confidence: medium
+  sources:
+    - corpus: ot_pseudepigrapha
+      ref: 2 Enoch 8:5
+      quote: In paradise, at the tree of life, two springs flow out with honey and milk, and their springs send out oil and wine, going down to the paradise of Eden.
+      quote_kind: paraphrase
+      date_note: 2 Enoch c. 1st c. CE (Slavonic; dating debated)
+    - corpus: tanakh
+      ref: Exodus 3:8
+    - corpus: tanakh
+      ref: Genesis 2:10
+  note: >
+    The rivers of paradise (Gen 2:10) and the land "flowing with milk and honey"
+    combine in Jewish and Christian visions of paradise with rivers of milk, honey,
+    oil and wine (2 Enoch 8:5; the Apocalypse of Paul 23, which has rivers of milk,
+    honey, wine and oil). The Quranic four rivers have their closest parallels there.
+  scholarship: [reynolds2018, tisdall1905]

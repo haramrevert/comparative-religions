@@ -1,0 +1,21 @@
+- id: q112-001-god-is-one-not-begotten
+  quran: "112:1-4"
+  title: '"He is God, One ... He neither begets nor is begotten"'
+  type: polemic
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: Deuteronomy 6:4
+    - corpus: patristic
+      ref: Nicene-Constantinopolitan Creed (381 CE)
+      quote: >
+        "... one Lord Jesus Christ, the only-begotten Son of God, begotten of the Father
+        before all ages ... begotten, not made, of one substance with the Father."
+      quote_kind: paraphrase
+  note: >
+    Verse 1 (huwa allāhu aḥad) echoes the Shema ("YHWH is one", Hebrew eḥad). Verse 3
+    (lam yalid wa-lam yūlad) reads as a direct denial of the creedal language of
+    the Son as "begotten" (Greek gennēthenta, Syriac ilīd). The Shema link is
+    probable but not verbal beyond "one"; the anti-Nicene thrust is widely accepted.
+    Nöldeke places this surah early, though many scholars now date it later.
+  scholarship: [neuwirth2010, sinai2017, reynolds2018]

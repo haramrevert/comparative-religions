@@ -1,0 +1,58 @@
+- id: q027-016-solomon-speech-of-birds
+  quran: "27:16-19"
+  title: Solomon taught "the speech of birds"; hears an ant
+  type: extra_biblical
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: 1 Kings 4:33
+    - corpus: tanakh
+      ref: Proverbs 6:6
+  note: >
+    1 Kings says Solomon spoke "of animals and of birds"; Jewish lore turned this into
+    understanding their speech (Targum Sheni to Esther 1:2). The valley of the ants
+    may echo Proverbs 6:6 ("go to the ant"), traditionally ascribed to Solomon. The
+    talking ant itself has no clear pre-Islamic source.
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q027-020-hoopoe-queen-of-sheba
+  quran: "27:20-44"
+  title: The hoopoe reports on the Queen of Sheba, carries Solomon's letter; she visits
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: 1 Kings 10:1-10
+    - corpus: targum
+      ref: Targum Sheni to Esther 1:2
+      quote: >
+        Solomon, master of beasts, birds and demons, notices the wild cock (hoopoe)
+        missing. It reports a land, Kitor, ruled by the Queen of Sheba, that does not
+        serve him. Solomon sends it with a letter tied to its wing, and she comes to him.
+      quote_kind: paraphrase
+      date_note: Targum Sheni c. 7th-8th c. CE; dating disputed, may be post-Quranic
+  note: >
+    The Bible has only the queen's visit. The missing bird, its report, the sealed
+    letter and her obedience are all in Targum Sheni, almost scene for scene.
+    Because Targum Sheni's date is uncertain (most place it around the 7th century or
+    later), the direction of influence is debated. Geiger and Speyer regarded the
+    rabbinic legend as the source.
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q027-044-glass-floor
+  quran: "27:44"
+  title: The Queen mistakes a glass floor for water and uncovers her legs
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: targum
+      ref: Targum Sheni to Esther 1:2
+      quote: >
+        Solomon receives the queen sitting in a house of glass. Thinking he sits in
+        water, she lifts her garment to cross, revealing hairy legs, and Solomon
+        comments on it.
+      quote_kind: paraphrase
+      date_note: dating disputed (see above)
+  note: >
+    The glass floor that looks like water is a very specific shared detail, with no
+    trace in 1 Kings. The hairy-legs motif is not in the Quran but appears in Muslim
+    tafsir, which shows the full legend was known to early exegetes.
+  scholarship: [geiger1833, speyer1931, reynolds2018]

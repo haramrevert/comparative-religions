@@ -1,0 +1,77 @@
+- id: q038-021-david-two-litigants
+  quran: "38:21-25"
+  title: Two litigants climb into David's sanctuary; "ninety-nine ewes and one ewe"; David repents
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: 2 Samuel 12:1-13
+  note: >
+    The case of the man with ninety-nine ewes who takes his brother's single ewe is
+    Nathan's parable of the rich man and the poor man's one lamb. David then realises
+    he has been tested and repents. The Quran omits the Bathsheba and Uriah
+    background that gives the parable its point, either because the audience knew it
+    or because the Quran avoids attributing adultery and murder to a prophet.
+  scholarship: [speyer1931, reynolds2018]
+- id: q038-034-body-on-solomons-throne
+  quran: "38:34-35"
+  title: Solomon tested; "a body" placed on his throne
+  type: extra_biblical
+  confidence: medium
+  sources:
+    - corpus: bavli
+      ref: Gittin 68a-b
+      quote: >
+        The demon king Ashmedai takes Solomon's ring, flings him far away and sits on
+        his throne in Solomon's likeness, while Solomon wanders as a beggar until he
+        recovers his kingdom.
+      quote_kind: paraphrase
+      url: https://www.sefaria.org/Gittin.68b
+  note: >
+    The cryptic "We placed on his throne a body (jasad), then he turned back" was
+    explained by Muslim exegetes with the story of a demon taking Solomon's ring and
+    throne. That is exactly the Talmudic Ashmedai legend. The Quranic verse itself is
+    allusive, so medium confidence.
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q038-041-job
+  quran: "38:41-44"
+  title: Job afflicted by Satan, restored with his family "and the like of them"
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Job 1:12
+    - corpus: tanakh
+      ref: Job 42:10-13
+  note: >
+    Satan as the agent of Job's affliction, and the doubling of his family and
+    possessions at the restoration, follow the Book of Job. The command to strike
+    "with a bundle" (38:44) so as not to break an oath is explained in tafsir by an
+    oath to beat his wife, who in the Testament of Job and the Septuagint (Job 2:9)
+    is a prominent figure. Low confidence for that detail.
+  scholarship: [speyer1931, reynolds2018]
+- id: q038-071-iblis-fire-vs-clay
+  quran: "38:71-85"
+  title: Iblis refuses to bow, "I am better than him; You created me from fire and him from clay"
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: syriac_christian
+      ref: Cave of Treasures 2-3
+      quote: >
+        The rebellious angel refuses to worship Adam, arguing that he is fire and
+        spirit and Adam is dust, and is cast out of heaven.
+      quote_kind: paraphrase
+      translation: after E.A.W. Budge (1927)
+      date_note: c. 4th-6th c. CE
+    - corpus: ot_pseudepigrapha
+      ref: Life of Adam and Eve (Latin Vita) 14-16
+      quote: '"I will not worship an inferior and younger being than I." ... "I will set my seat above the stars of heaven and will be like the Highest."'
+      quote_kind: excerpt
+      translation: Wells/Charles (1913), as commonly reproduced
+  note: >
+    The fire-versus-clay argument (also 7:12) is the distinctive point. It is
+    Christian, not rabbinic, and best paralleled in the Cave of Treasures. Satan's
+    request for a reprieve to mislead humanity (38:79-85) matches his vow of revenge
+    in the Vita.
+  scholarship: [speyer1931, reynolds2010, witztum2011, reynolds2018]
