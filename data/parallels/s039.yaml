@@ -1,0 +1,17 @@
+- id: q039-068-trumpet-blown-twice
+  quran: "39:68-70"
+  title: The trumpet is blown, all swoon; blown again, they rise; the book is laid open
+  type: motif
+  confidence: medium
+  sources:
+    - corpus: new_testament
+      ref: 1 Corinthians 15:52
+    - corpus: new_testament
+      ref: 1 Thessalonians 4:16
+    - corpus: new_testament
+      ref: Revelation 20:12
+  note: >
+    The last trumpet that raises the dead, and the opened books, are New Testament
+    apocalyptic (with roots in Isaiah 27:13 and Daniel 7:10). The double blast has
+    analogues in later Jewish and Christian apocalypses. A shared stock image.
+  scholarship: [reynolds2018, sinai2017]

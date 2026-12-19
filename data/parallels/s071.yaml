@@ -1,0 +1,21 @@
+- id: q071-001-noah-preaches
+  quran: "71:1-28"
+  title: Noah as a preacher warning his people before the flood
+  type: extra_biblical
+  confidence: medium
+  sources:
+    - corpus: new_testament
+      ref: 2 Peter 2:5
+    - corpus: bavli
+      ref: Sanhedrin 108b
+      quote: '"Noah the righteous would rebuke the people of his generation."'
+      quote_kind: verbatim
+      translation: William Davidson Edition (Sefaria)
+      url: https://www.sefaria.org/Sanhedrin.108b
+  note: >
+    In Genesis Noah never speaks before the flood. Noah the preacher of repentance
+    belongs to post-biblical tradition: Jewish (Sanhedrin 108b, Genesis Rabbah 30:7),
+    Christian (2 Peter 2:5, 1 Clement 7:6) and Sibylline Oracles 1. The Quran makes
+    this the template of its own prophetic preaching. The named idols of 71:23 are
+    Arabian, not biblical.
+  scholarship: [geiger1833, speyer1931, reynolds2018]

@@ -1,0 +1,44 @@
+- id: q026-018-pharaoh-reminds-moses-of-killing
+  quran: "26:18-22"
+  title: Pharaoh reminds Moses he was raised in his house and killed a man
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Exodus 2:10-15
+  note: >
+    Moses' upbringing at the Egyptian court, his killing of the Egyptian and his
+    flight follow Exodus 2. The Quran stages it as dialogue between Pharaoh and the
+    returned Moses, which Exodus does not have.
+  scholarship: [speyer1931, reynolds2018]
+- id: q026-032-staff-swallows-magicians
+  quran: "26:32-51"
+  title: Contest with Pharaoh's magicians; the staff-serpent swallows their tricks
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Exodus 7:10-12
+  note: >
+    The serpent swallowing the magicians' rods is Exodus 7:12. In the Quran the
+    magicians convert and are threatened with crucifixion and the cutting off of
+    hands and feet (26:49; 7:124; 20:71), which is not in Exodus. Jewish tradition
+    names the magicians Jannes and Jambres (2 Timothy 3:8; CD 5:18-19) but has no
+    conversion.
+  scholarship: [speyer1931, reynolds2018]
+- id: q026-063-sea-split
+  quran: "26:63-66"
+  title: The sea split, "each part like a great mountain"; pursuers drowned
+  type: close_wording
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Exodus 14:21-28
+    - corpus: tanakh
+      ref: Exodus 15:8
+  note: >
+    Moses strikes the sea with his staff and it parts. "Each part like a great
+    mountain" (ka-ṭ-ṭawdi l-ʿaẓīm) corresponds to "the floods stood upright as a heap"
+    (Exod 15:8). The striking with the staff blends Exod 14:16 (stretch out the rod)
+    with the striking of the rock (Exod 17:6).
+  scholarship: [speyer1931, reynolds2018]

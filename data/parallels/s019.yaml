@@ -1,0 +1,126 @@
+- id: q019-002-zechariah-son-announced
+  quran: "19:2-15"
+  title: Zechariah, old and with a barren wife, is promised John and struck speechless
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: new_testament
+      ref: Luke 1:5-25
+  note: >
+    The old priest, the barren wife, the unprecedented name John ("We have not given
+    this name to anyone before", 19:7; cf. Luke 1:61 "none of your relatives is
+    called by this name") and the sign of muteness follow Luke 1. The Quran makes the
+    muteness a sign Zechariah asks for, lasting three nights, not a punishment lasting
+    until the birth.
+  scholarship: [speyer1931, mourad2008, reynolds2018]
+- id: q019-016-annunciation-to-mary
+  quran: "19:16-21"
+  title: The spirit appears to Mary as a man and announces a pure son
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: new_testament
+      ref: Luke 1:26-38
+  note: >
+    The annunciation and Mary's objection ("how shall I have a son when no man has
+    touched me?" vs. Luke 1:34 "seeing I am a virgin") follow Luke. Mary withdrawing
+    "to an eastern place" and behind a screen (19:16-17) resembles the
+    Protoevangelium, where Mary weaves the Temple veil when the annunciation comes
+    (Prot. Jas. 10-11).
+  scholarship: [mourad2008, reynolds2018]
+- id: q019-022-palm-tree-and-stream
+  quran: "19:22-26"
+  title: Mary gives birth under a palm; told to shake it for dates; a stream flows beneath her
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: nt_apocrypha
+      ref: Gospel of Pseudo-Matthew 20
+      quote: '"O tree, bend your branches, and refresh my mother with your fruit." ... "open from your roots a vein of water which has been hid in the earth."'
+      quote_kind: excerpt
+      translation: Ante-Nicene Fathers vol. 8 (New Advent)
+      url: https://www.newadvent.org/fathers/0848.htm
+      date_note: Pseudo-Matthew is a Latin text of c. 600-625 CE; the palm miracle itself is older
+  note: >
+    The palm that feeds Mary and the spring that appears are told in Pseudo-Matthew,
+    though there during the flight into Egypt rather than at the birth. Since the
+    Latin text is roughly contemporary with Muhammad, it cannot be the direct
+    source. Shoemaker shows that both the palm/spring miracle and a nativity "on the
+    way" were attached to the Kathisma church near Bethlehem, where a rock and a
+    spring marked the spot. That points to oral Palestinian Christian tradition
+    reaching Arabia. The Gospels have no birth under a tree.
+  scholarship: [shoemaker2003, mourad2008, reynolds2018]
+- id: q019-027-sister-of-aaron
+  quran: "19:27-28"
+  title: Mary addressed as "sister of Aaron"
+  type: extra_biblical
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: Exodus 15:20
+    - corpus: tanakh
+      ref: Numbers 26:59
+  note: >
+    Mary (Maryam) is called "sister of Aaron" here and "daughter of ʿImrān" (Amram) at
+    66:12 and 3:35, the family of Miriam, sister of Aaron and Moses, in the Torah.
+    Critics read this as a confusion of the two Marys/Miriams. Defenders read it as
+    typology, which is also attested in Christian exegesis that paired Miriam and the
+    Virgin Mary (e.g. Ephrem). Either way, the Quran's genealogy of Mary depends on
+    the Miriam of Exodus and Numbers.
+  scholarship: [reynolds2010, mourad2008, reynolds2018]
+- id: q019-029-infant-jesus-speaks
+  quran: "19:29-33"
+  title: The newborn Jesus speaks from the cradle in Mary's defence
+  type: extra_biblical
+  confidence: medium
+  sources:
+    - corpus: nt_apocrypha
+      ref: Arabic Infancy Gospel 1
+      quote: '"I am Jesus, the Son of God, the Logos, whom you have brought forth, as the Angel Gabriel announced to you."'
+      quote_kind: verbatim
+      translation: Ante-Nicene Fathers vol. 8 (New Advent)
+      url: https://www.newadvent.org/fathers/0806.htm
+      date_note: Arabic text post-Islamic; probably translated from a Syriac infancy gospel of c. 5th-6th c.
+  note: >
+    The infant Jesus speaking in the cradle (also 3:46, 5:110) appears in the Arabic
+    Infancy Gospel. Its surviving Arabic form is later than the Quran, so the
+    agreement shows a shared Syriac Christian infancy tradition, not a
+    demonstrated source. The content is reversed: there Jesus proclaims himself Son
+    of God; in the Quran he says "I am the servant of God".
+  scholarship: [mourad2008, reynolds2018]
+- id: q019-041-abraham-and-his-fathers-idols
+  quran: "19:41-50"
+  title: Abraham argues with his idol-worshipping father and leaves him
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Joshua 24:2
+    - corpus: ot_pseudepigrapha
+      ref: Jubilees 12:1-8
+      quote: >
+        Abram says to his father Terah, "What help or profit do we have from these idols
+        which you worship ...? They are a work of the hands ... Do not worship them";
+        Terah answers that he fears the people.
+      quote_kind: paraphrase
+      date_note: Jubilees c. 160-150 BCE
+  note: >
+    Joshua 24:2 says only that Terah "served other gods". The dialogue in which
+    Abraham reasons with his father about idols that can neither hear nor help is
+    from Jubilees 12, and Genesis Rabbah 38:13 develops it. Recurs at 6:74, 21:52,
+    26:70, 43:26.
+  scholarship: [geiger1833, speyer1931, lowin2006, reynolds2018]
+- id: q019-056-idris-raised-high
+  quran: "19:56-57"
+  title: Idris "raised to a high place"
+  type: motif
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: Genesis 5:24
+  note: >
+    Islamic tradition identifies Idrīs with Enoch, whom "God took" (Gen 5:24) and who
+    is the exalted scribe of 1 Enoch and 2 Enoch. The Quranic phrase fits that
+    identification, but the name Idrīs is unexplained (proposals include Andreas, the
+    cook of the Alexander Romance, and Esdras/Ezra). Medium confidence.
+  scholarship: [reynolds2018]

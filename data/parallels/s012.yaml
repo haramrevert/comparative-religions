@@ -1,0 +1,211 @@
+- id: q012-004-joseph-dream-stars
+  quran: "12:4-6"
+  title: Joseph dreams of eleven stars, the sun and the moon bowing to him; Jacob warns him
+  type: close_wording
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 37:9-11
+  note: >
+    Surah 12 is the Quran's only sustained single narrative and follows Genesis
+    37-50 closely. The dream is reproduced with its exact numbers. In Genesis Jacob
+    rebukes Joseph, but in the Quran he warns him not to tell his brothers.
+  scholarship: [speyer1931, witztum2011b, reynolds2018]
+- id: q012-008-brothers-plot-well-shirt
+  quran: "12:8-18"
+  title: The brothers' jealousy, one urges the well instead of murder, the shirt with false blood, "a wolf ate him"
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 37:18-24
+    - corpus: tanakh
+      ref: Genesis 37:31-35
+  note: >
+    The plot, the brother who argues against killing (Reuben in Genesis), the pit,
+    the shirt dipped in blood and the claim that a wild beast devoured him follow
+    Genesis 37. Jacob's "beautiful patience" replaces his inconsolable mourning, and
+    he suspects the lie from the start.
+  scholarship: [speyer1931, witztum2011b, reynolds2018]
+- id: q012-019-caravan-sells-joseph
+  quran: "12:19-21"
+  title: A caravan draws Joseph from the well and sells him cheaply; his Egyptian master tells his wife to honour him
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 37:25-28
+    - corpus: tanakh
+      ref: Genesis 39:1-4
+  note: >
+    The caravan and the sale "for a few dirhams" (Genesis: twenty pieces of silver)
+    and Joseph's rise in his master's house follow Genesis. The Quran does not name
+    Potiphar (later called al-ʿAzīz).
+  scholarship: [speyer1931, reynolds2018]
+- id: q012-023-seduction-torn-shirt
+  quran: "12:23-29"
+  title: The master's wife tries to seduce Joseph; he flees and his shirt is torn from behind
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 39:7-18
+  note: >
+    The seduction, Joseph's flight and the garment left in her hands follow Genesis
+    39. The Quran adds a witness from her household who reasons that a shirt torn
+    from the back proves Joseph's innocence. Witztum treats the Syriac verse homilies on Joseph
+    (ascribed to Narsai, Ephrem and Balai) as the closest milieu for this kind of
+    elaboration. The specific torn-shirt test still needs a verified source here.
+  scholarship: [speyer1931, witztum2011b, kugel1990, reynolds2018]
+- id: q012-024-proof-of-his-lord
+  quran: "12:24"
+  title: '"She desired him and he would have desired her, had he not seen the proof of his Lord"'
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: bavli
+      ref: Sotah 36b
+      quote: '"At that moment his father''s image [deyokeno] came and appeared to him in the window."'
+      quote_kind: verbatim
+      translation: William Davidson Edition (Sefaria)
+      url: https://www.sefaria.org/Sotah.36b
+  note: >
+    Genesis makes Joseph spotless. Rabbinic exegesis held that Joseph almost gave in
+    and was stopped by a vision of his father's face (Sotah 36b; Genesis Rabbah 87:7).
+    The Quran's ambiguous "proof" (burhān) was explained by early Muslim exegetes
+    in the same way: Joseph saw the image of Jacob. This is one of the strongest
+    rabbinic-Quranic links in the Joseph story.
+  scholarship: [geiger1833, kugel1990, reynolds2018]
+- id: q012-030-women-cut-their-hands
+  quran: "12:30-32"
+  title: The city women gossip; at her banquet they are given knives, see Joseph and cut their hands
+  type: extra_biblical
+  confidence: medium
+  sources:
+    - corpus: tanhuma
+      ref: Midrash Tanhuma, Vayeshev 5
+      quote: '"she gave each of them an ethrog and a knife" ... "When they saw Joseph''s handsome countenance, they cut their hands."'
+      quote_kind: excerpt
+      translation: Samuel A. Berman, Midrash Tanhuma-Yelammedenu (Sefaria)
+      url: https://www.sefaria.org/Midrash_Tanchuma,_Vayeshev.5
+      date_note: Tanhuma's redaction is c. 5th-9th c.; this episode may be post-Quranic
+  note: >
+    The Genesis account has nothing of this. The Tanhuma version is nearly
+    identical, but its date is uncertain. Kugel (In Potiphar's House) argues the motif
+    probably grew out of older Jewish exegesis of Genesis 39 and the "women of the
+    house". Others think the Tanhuma borrowed it from Islamic tradition. Medium
+    confidence, with the direction of influence open.
+  scholarship: [kugel1990, geiger1833, reynolds2018]
+- id: q012-036-prisoners-dreams
+  quran: "12:36-42"
+  title: Two fellow prisoners dream (wine and bread with birds); one restored, one crucified; Joseph asks to be remembered and is forgotten
+  type: close_wording
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 40:5-23
+  note: >
+    The cupbearer's wine dream, the baker's dream of birds eating bread from his
+    head, their opposite fates, Joseph's request "mention me to your master" (Gen
+    40:14) and the cupbearer's forgetting (40:23) are kept nearly exactly. Joseph
+    also preaches monotheism to his fellow prisoners, which is a Quranic addition.
+  scholarship: [speyer1931, reynolds2018]
+- id: q012-043-kings-dream
+  quran: "12:43-49"
+  title: The king's dream of seven fat and seven lean cows and seven green and dry ears; seven years of plenty and famine
+  type: close_wording
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 41:1-7
+    - corpus: tanakh
+      ref: Genesis 41:25-36
+  note: >
+    Pharaoh's dreams and Joseph's interpretation are reproduced with their numbers
+    and images intact. The Quran calls the ruler "the king" (al-malik) in the Joseph
+    story, while Genesis calls him Pharaoh throughout.
+  scholarship: [speyer1931, reynolds2018]
+- id: q012-058-brothers-come-to-egypt
+  quran: "12:58-62"
+  title: The brothers come for grain and do not recognise Joseph; he demands their youngest brother; their money is returned in their bags
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 42:6-8
+    - corpus: tanakh
+      ref: Genesis 42:18-28
+  note: >
+    The recognition scene, the demand to bring Benjamin and the money hidden in their
+    sacks come directly from Genesis 42.
+  scholarship: [speyer1931, reynolds2018]
+- id: q012-067-different-gates-evil-eye
+  quran: "12:67-68"
+  title: Jacob tells his sons not to enter by one gate but by different gates
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: genesis_rabbah
+      ref: Genesis Rabbah 91:6
+      quote: '"do not enter through one gate and do not stand in one place, so that the evil eye will not have dominion over you."'
+      quote_kind: verbatim
+      translation: The Sefaria Midrash Rabbah, 2022
+      url: https://www.sefaria.org/Bereshit_Rabbah.91.6
+  note: >
+    Not in Genesis. The midrash, explaining Jacob's words in Gen 42:1-5, has Jacob
+    instruct his sons to enter Egypt by separate gates for fear of the evil eye. The
+    Quran has the same instruction, and the Muslim commentators give the same
+    reason (the evil eye). A clear rabbinic detail from a pre-Islamic midrash.
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q012-070-cup-in-benjamins-bag
+  quran: "12:70-79"
+  title: The king's cup is put in the youngest brother's bag; he is detained
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 44:1-17
+  note: >
+    The planted cup, the pursuit, the search starting with the eldest and ending
+    with the youngest, and the detention of Benjamin follow Genesis 44. In the Quran
+    Joseph has already privately revealed himself to Benjamin.
+  scholarship: [speyer1931, reynolds2018]
+- id: q012-084-jacob-blinded-by-grief
+  quran: "12:84-96"
+  title: Jacob's eyes turn white from grief; Joseph's shirt cast on his face restores his sight
+  type: narrative
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: Genesis 37:34-35
+    - corpus: tanakh
+      ref: Genesis 45:25-28
+    - corpus: tanakh
+      ref: Genesis 48:10
+  note: >
+    Genesis has Jacob mourning inconsolably, reviving when he hears Joseph lives
+    ("the spirit of Jacob ... revived"), and later dim-sighted with age (48:10). The
+    blindness from grief and the healing shirt are not in Genesis. They form a
+    Quranic (or pre-Quranic oral) dramatisation that frames the story with the
+    shirt (bloody shirt, torn shirt, healing shirt). Witztum discusses Syriac
+    parallels for the garment theme.
+  scholarship: [witztum2011b, reynolds2018]
+- id: q012-099-parents-bow-dream-fulfilled
+  quran: "12:99-101"
+  title: Joseph raises his parents on the throne and they fall prostrate; "this is the interpretation of my dream"
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 37:10
+    - corpus: tanakh
+      ref: Genesis 35:19
+    - corpus: tanakh
+      ref: Genesis 50:18
+  note: >
+    The fulfilment of the dream of 12:4 has "his parents" bowing. In Genesis, Rachel,
+    the "moon" of Jacob's own interpretation, has already died (35:19) before Jacob
+    comes to Egypt. Jacob's own retort in Gen 37:10 ("shall I and your mother ...
+    bow?") made this a known exegetical problem. The Quran either ignores it or
+    follows a version in which the mother is alive. The prostration itself reflects Gen 42:6 and 50:18.
+  scholarship: [speyer1931, reynolds2018]

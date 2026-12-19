@@ -1,0 +1,29 @@
+- id: q015-026-iblis-refuses-to-bow
+  quran: "15:26-43"
+  title: Angels told to bow to Adam; Iblis refuses because Adam is made of clay
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: ot_pseudepigrapha
+      ref: Life of Adam and Eve (Latin Vita) 13-16
+      quote: 'Michael: "Worship the image of God ..." The devil: "I will not worship an inferior and younger being than I."'
+      quote_kind: excerpt
+      translation: L.S.A. Wells in R.H. Charles, APOT (1913), as commonly reproduced; not yet checked against print
+      date_note: Vita c. 1st-5th c. CE; Greek/Latin/Armenian/Georgian versions
+    - corpus: syriac_christian
+      ref: Cave of Treasures 2-3
+      quote: >
+        When the angels are commanded to worship Adam, the head of the lower order
+        refuses, reasoning that he is fire and spirit and should not worship a being
+        made of dust; he is cast down and becomes Satan.
+      quote_kind: paraphrase
+      translation: after E.A.W. Budge, The Book of the Cave of Treasures (1927)
+      date_note: Cave of Treasures c. 4th-6th c. CE (some date the final form to c. 600)
+  note: >
+    The fall of Satan for refusing to venerate Adam is absent from the Bible and from
+    classical rabbinic literature. It is a Christian (Adam-Christ typology) motif
+    known from the Life of Adam and Eve and the Syriac Cave of Treasures. The Cave of
+    Treasures matches the Quran's specific argument from substance (fire versus
+    clay, 7:12, 38:76). The scene recurs seven times (2:34, 7:11, 15:28, 17:61,
+    18:50, 20:116, 38:71).
+  scholarship: [speyer1931, reynolds2010, witztum2011, reynolds2018]

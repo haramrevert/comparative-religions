@@ -1,0 +1,28 @@
+- id: q055-013-refrain-psalm-136
+  quran: "55:13"
+  title: Litany refrain ("Which of the favours of your Lord will you deny?")
+  type: motif
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: Psalm 136:1-9
+  note: >
+    Surah 55 repeats one refrain 31 times after each enumeration of God's works in
+    creation, as Psalm 136 repeats "for his loving kindness endures forever" after
+    each line. Neuwirth reads Surah 55 as a Quranic re-working of the psalm's
+    liturgical form. The parallel is structural (genre and refrain), not verbal.
+  scholarship: [neuwirth2010]
+- id: q055-026-all-perishes-face-remains
+  quran: "55:26-27"
+  title: Everything perishes; only the Lord's face remains
+  type: close_wording
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: Psalm 102:25-27
+  note: >
+    The contrast between perishing creation and the permanence of God is close to
+    Psalm 102:26-27 ("they will perish, but you will endure"). The wording differs
+    ("face" in the Quran), and the idea is widespread, so this is a probable echo
+    rather than a demonstrable quotation. Compare 28:88.
+  scholarship: [reynolds2018]

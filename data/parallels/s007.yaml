@@ -1,0 +1,247 @@
+- id: q007-011-iblis-created-from-fire
+  quran: "7:11-18"
+  title: '"I am better than him: You created me from fire and him from clay"'
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: syriac_christian
+      ref: Cave of Treasures 2-3
+      quote: The rebel angel refuses to worship Adam because he is fire and spirit and Adam is dust.
+      quote_kind: paraphrase
+      date_note: c. 4th-6th c. CE
+    - corpus: ot_pseudepigrapha
+      ref: Life of Adam and Eve (Latin Vita) 13-16
+      quote: '"I will not worship an inferior and younger being than I."'
+      quote_kind: excerpt
+  note: >
+    See 15:26 and 38:71. Here Iblis also vows to lie in wait for humans "from in
+    front and behind, right and left" (7:16-17), which corresponds to the Vita's
+    devil explaining that he deceived Eve out of revenge for his expulsion.
+  scholarship: [speyer1931, reynolds2010, reynolds2018]
+- id: q007-019-fall-from-the-garden
+  quran: "7:19-25"
+  title: Adam and his wife eat from the tree, their nakedness appears, they cover themselves with leaves and are sent down
+  type: close_wording
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 3:4-7
+    - corpus: tanakh
+      ref: Genesis 3:23
+  note: >
+    Satan's promise that they would become "angels or immortals" (7:20) recasts
+    "you will be like God" (Gen 3:5). "Their shame became apparent ... they began to
+    fasten together over themselves leaves of the garden" (7:22) is Gen 3:7. The
+    Quran blames both equally; Eve is not singled out, and is not named.
+  scholarship: [speyer1931, reynolds2018]
+- id: q007-040-camel-through-needle
+  quran: "7:40"
+  title: The arrogant will not enter paradise "until a camel passes through the eye of a needle"
+  type: close_wording
+  confidence: high
+  sources:
+    - corpus: new_testament
+      ref: Matthew 19:24
+    - corpus: new_testament
+      ref: Mark 10:25
+  note: >
+    The Gospel saying reproduced in the Quran. The Talmud has an elephant
+    through a needle's eye (Berakhot 55b), but the camel is the Gospel's. Some
+    exegetes, ancient and modern, read jamal/kamēlos as "rope". The Quran keeps the
+    Gospel's sense of impossibility and applies it to rejecters rather than the rich.
+  scholarship: [elbadawi2014, reynolds2018]
+- id: q007-044-dwellers-of-fire-ask-for-water
+  quran: "7:44-50"
+  title: Paradise and fire call to each other across a barrier; the damned beg for water
+  type: close_wording
+  confidence: high
+  sources:
+    - corpus: new_testament
+      ref: Luke 16:23-26
+  note: >
+    The people of the fire calling "pour some water on us" (7:50) and the barrier
+    between the two groups (7:46, ḥijāb, with the "heights", al-aʿrāf) correspond to
+    the rich man in Hades who sees Abraham across "a great gulf" and asks Lazarus to
+    cool his tongue with water. A close narrative and verbal parallel.
+  scholarship: [elbadawi2014, reynolds2018]
+- id: q007-054-six-days-throne
+  quran: "7:54"
+  title: Heavens and earth created in six days, then God "established Himself on the Throne"
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 1:31
+    - corpus: tanakh
+      ref: Exodus 20:11
+  note: >
+    The six days are biblical (repeated at 10:3, 11:7, 25:59, 32:4, 50:38, 57:4). In
+    place of the seventh-day rest, the Quran has God mounting the throne. See 50:38
+    for the explicit denial of weariness. 41:9-12 complicates the count (2 + 4 + 2
+    days), a tension the exegetes harmonised.
+  scholarship: [geiger1833, reynolds2018]
+- id: q007-103-magicians-serpent
+  quran: "7:103-126"
+  title: Moses before Pharaoh, the staff becomes a serpent and swallows the magicians' illusions; the magicians believe
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Exodus 7:8-13
+  note: >
+    Same story as 26:32-51 and 20:56-73. The magicians' conversion and Pharaoh's
+    threat to crucify them have no biblical basis.
+  scholarship: [speyer1931, reynolds2018]
+- id: q007-133-plagues
+  quran: "7:130-135"
+  title: Plagues on Egypt, "flood, locusts, lice, frogs and blood", each lifted at Moses' prayer, then broken promises
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Exodus 7:20-21
+    - corpus: tanakh
+      ref: Exodus 8:2-6
+    - corpus: tanakh
+      ref: Exodus 8:16-17
+    - corpus: tanakh
+      ref: Exodus 10:12-15
+    - corpus: tanakh
+      ref: Exodus 8:8-15
+  note: >
+    Four of the five plagues named (locusts, lice, frogs, blood) are from Exodus,
+    and the cycle of Pharaoh begging Moses to pray, the plague lifting and Pharaoh
+    reneging is Exod 8:8-15 and 9:27-35. "Flood" (ṭūfān) may stand for the hail and
+    storm (Exod 9:23-25). 17:101 counts "nine signs".
+  scholarship: [speyer1931, reynolds2018]
+- id: q007-142-forty-nights-see-god
+  quran: "7:142-145"
+  title: Moses' appointment of thirty plus ten nights; he asks to see God, the mountain crumbles; the tablets given
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Exodus 24:18
+    - corpus: tanakh
+      ref: Exodus 33:18-23
+    - corpus: tanakh
+      ref: Exodus 31:18
+  note: >
+    The forty days on the mountain (Exod 24:18, 34:28), Moses' request "show me your
+    glory" and God's answer "you cannot see my face" (Exod 33:18-20), and the
+    tablets written by God are from Exodus. God "manifesting himself to the mountain"
+    so that it collapses resembles theophany imagery (Exod 19:18; Judges 5:5, Psalm
+    97:5 "the mountains melt like wax"). Aaron left in charge (7:142) matches Exod
+    24:14.
+  scholarship: [speyer1931, reynolds2018]
+- id: q007-148-calf-throws-tablets
+  quran: "7:148-154"
+  title: The lowing calf; Moses returns, throws down the tablets and seizes his brother by the head
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Exodus 32:19-24
+  note: >
+    See 20:85-98 for the lowing calf and its rabbinic parallels. Moses throwing the
+    tablets and confronting Aaron, and Aaron's self-defence ("the people ... were
+    about to kill me" ≈ "you know the people, that they are set on evil"), follow
+    Exodus 32.
+  scholarship: [speyer1931, pregill2020, reynolds2018]
+- id: q007-155-seventy-men
+  quran: "7:155"
+  title: Moses chooses seventy men for the appointment
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Exodus 24:1
+    - corpus: tanakh
+      ref: Exodus 24:9-11
+  note: >
+    The seventy elders who go up with Moses (Exod 24:1, 9; Num 11:16). The quaking
+    that seizes them echoes the people's terror at Sinai and Nadab and Abihu's fate
+    (Lev 10:1-2).
+  scholarship: [speyer1931, reynolds2018]
+- id: q007-160-twelve-tribes-twelve-springs
+  quran: "7:160"
+  title: Israel divided into twelve tribes; Moses strikes the rock and twelve springs gush out; cloud, manna and quails
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Exodus 17:5-6
+    - corpus: tanakh
+      ref: Exodus 15:27
+    - corpus: tanakh
+      ref: Exodus 16:13-15
+    - corpus: tanakh
+      ref: Exodus 13:21
+  note: >
+    The striking of the rock (Exod 17:6; Num 20:11) is combined with the twelve
+    springs of Elim (Exod 15:27), giving one spring per tribe, an idea also found in
+    rabbinic tradition about the well. Manna, quails and the guiding cloud come from
+    Exodus. Same at 2:57-60.
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q007-163-sabbath-breakers-apes
+  quran: "7:163-166"
+  title: The Sabbath-breaking town by the sea, turned into apes
+  type: motif
+  confidence: low
+  sources:
+    - corpus: tanakh
+      ref: Numbers 15:32-36
+    - corpus: bavli
+      ref: Sanhedrin 109a
+      quote: Of the builders of the Tower of Babel, one group was turned into apes, spirits, demons and night-demons.
+      quote_kind: paraphrase
+      url: https://www.sefaria.org/Sanhedrin.109a
+  note: >
+    The Bible punishes a single Sabbath-breaker with death (Num 15:32-36). No Jewish
+    source has a fishing town turned into apes. Transformation into apes as divine
+    punishment occurs in the Talmud for the generation of the dispersion. Low
+    confidence; the Quranic story (also 2:65, 5:60) may be a local legend.
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q007-171-mountain-raised-over-israel
+  quran: "7:171"
+  title: '"When We raised the mountain above them as if it were a canopy" to make them accept the covenant'
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Exodus 19:17
+    - corpus: bavli
+      ref: Shabbat 88a
+      quote: 'God "overturned the mountain above the Jews like a tub, and said to them: If you accept the Torah, excellent, and if not, there will be your burial."'
+      quote_kind: excerpt
+      translation: William Davidson Edition (Sefaria)
+      url: https://www.sefaria.org/Shabbat.88a
+  note: >
+    Exodus 19:17 says Israel stood "at the lower part" (be-taḥtīt, literally "under")
+    the mountain. The Talmud reads this literally: God held the mountain over them
+    and forced acceptance. The Quran has the same image here and at 2:63, 2:93 and
+    4:154. This is one of Geiger's standard examples of Talmudic exegesis in the
+    Quran.
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q007-172-primordial-covenant
+  quran: "7:172-173"
+  title: God takes all of Adam's descendants from their loins and makes them testify "Am I not your Lord?"
+  type: extra_biblical
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: Deuteronomy 29:14-15
+    - corpus: tanhuma
+      ref: Midrash Tanhuma (Buber), Nitzavim 3
+      quote: '"Because all the souls were there, [even] when [their] bodies had still not been created."'
+      quote_kind: verbatim
+      translation: Townsend 1989 (Sefaria)
+      url: https://www.sefaria.org/Midrash_Tanchuma_Buber,_Nitzavim.3
+      date_note: Tanhuma redaction c. 5th-9th c.
+  note: >
+    Deuteronomy 29 extends the covenant to "him who is not here with us today". The
+    midrash takes this to mean that all future souls were present at the covenant
+    (also Exodus Rabbah 28:6, which is later). The Quran universalises the
+    pre-existent-souls covenant from Israel to all humanity. Medium confidence
+    because the Tanhuma's date is uncertain.
+  scholarship: [speyer1931, reynolds2018]

@@ -1,0 +1,21 @@
+- id: q085-004-people-of-the-ditch
+  quran: "85:4-10"
+  title: '"People of the trench" who burned believers'
+  type: motif
+  confidence: low
+  sources:
+    - corpus: tanakh
+      ref: Daniel 3:19-23
+    - corpus: syriac_christian
+      ref: Letter of Simeon of Beth Arsham; Book of the Himyarites
+      quote: >
+        Syriac accounts of the massacre of the Christians of Najran (c. 523 CE) under the
+        Jewish Himyarite king Yusuf Dhu Nuwas, including the burning of martyrs.
+      quote_kind: paraphrase
+  note: >
+    Classical commentators already linked this passage to the Najran martyrs, which
+    makes it an allusion to a recent historical event known through Syriac Christian
+    martyr literature rather than a scriptural borrowing. Others read it as
+    eschatological (the damned in the fiery pit) or as an echo of the fiery furnace of
+    Daniel 3. Low confidence for any specific text.
+  scholarship: [reynolds2018, sinai2017]

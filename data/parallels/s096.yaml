@@ -1,0 +1,18 @@
+- id: q096-001-recite-in-the-name
+  quran: "96:1-5"
+  title: '"Recite in the name of your Lord": the prophetic call'
+  type: motif
+  confidence: low
+  sources:
+    - corpus: tanakh
+      ref: Isaiah 40:6
+    - corpus: tanakh
+      ref: Genesis 12:8
+  note: >
+    Arabic iqraʾ bi-smi rabbika echoes the Hebrew idiom qaraʾ be-shem YHWH ("call on
+    the name of the LORD", Gen 12:8 and often), and the command qeraʾ ("Cry!") in
+    Isaiah's call narrative. The verbal root q-r-ʾ is shared and the "call" setting is
+    similar, but the idiom is common Semitic, so dependence cannot be shown. The
+    later Muslim story of the angel saying "Read!" and Muhammad answering "I cannot
+    read" (Bukhari) is closer to Isaiah 29:12, but that is hadith, not Quran.
+  scholarship: [neuwirth2010, sinai2017, reynolds2018]

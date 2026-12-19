@@ -1,0 +1,12 @@
+- id: q029-014-noah-950-years
+  quran: "29:14"
+  title: Noah remained among his people "a thousand years less fifty"
+  type: close_wording
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 9:29
+  note: >
+    950 years is Noah's total lifespan in Genesis 9:29. The Quran makes it the
+    duration of his preaching before the flood.
+  scholarship: [speyer1931, reynolds2018]

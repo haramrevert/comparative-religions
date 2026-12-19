@@ -1,0 +1,13 @@
+- id: q051-024-abrahams-guests
+  quran: "51:24-30"
+  title: Abraham's honoured guests announce a son; his wife strikes her face
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 18:1-15
+  note: >
+    The angelic visitors, the fatted calf, the announcement of a son and the wife's
+    astonishment at her age follow Genesis 18. The detail that the guests did not eat
+    is developed at 11:69-70; see that entry for the post-biblical sources.
+  scholarship: [speyer1931, reynolds2018]

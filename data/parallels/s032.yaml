@@ -1,0 +1,31 @@
+- id: q032-005-day-of-a-thousand-years
+  quran: "32:5"
+  title: A day with God "whose measure is a thousand years of what you count"
+  type: close_wording
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Psalm 90:4
+    - corpus: new_testament
+      ref: 2 Peter 3:8
+  note: >
+    The equation of a divine day with a thousand years is Psalm 90:4, reused in 2
+    Peter 3:8 and in Jewish chronology (Jubilees 4:30, Genesis Rabbah 8:2). Same
+    formula at 22:47; 70:4 gives 50,000 years.
+  scholarship: [reynolds2018]
+- id: q032-017-no-soul-knows-what-is-hidden
+  quran: "32:17"
+  title: '"No soul knows what has been hidden for them of comfort for eyes"'
+  type: close_wording
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Isaiah 64:4
+    - corpus: new_testament
+      ref: 1 Corinthians 2:9
+  note: >
+    Paul's "things which an eye didn't see, and an ear didn't hear ... which God has
+    prepared for those who love him", adapted from Isaiah 64:4, is behind the Quranic
+    verse. A hadith qudsī (Bukhari) quotes almost Paul's wording exactly and cites
+    this verse as its proof text.
+  scholarship: [reynolds2018, elbadawi2014]

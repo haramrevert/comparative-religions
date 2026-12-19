@@ -1,0 +1,15 @@
+- id: q066-012-mary-daughter-of-imran
+  quran: "66:12"
+  title: Mary, "daughter of ʿImrān", who guarded her chastity
+  type: extra_biblical
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: Numbers 26:59
+    - corpus: tanakh
+      ref: Exodus 6:20
+  note: >
+    Amram (ʿImrān) is the father of Moses, Aaron and Miriam. The Quran makes Mary's
+    father ʿImrān, as it calls her "sister of Aaron" (19:28). See that entry for the
+    conflation-versus-typology debate.
+  scholarship: [reynolds2010, mourad2008, reynolds2018]

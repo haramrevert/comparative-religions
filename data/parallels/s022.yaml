@@ -1,0 +1,16 @@
+- id: q022-047-day-like-thousand-years
+  quran: "22:47"
+  title: '"A day with your Lord is like a thousand years of those you count"'
+  type: close_wording
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Psalm 90:4
+    - corpus: new_testament
+      ref: 2 Peter 3:8
+  note: >
+    Same formula as 32:5. Here it answers people who mock the delay of
+    judgment. That is also the context of 2 Peter 3:8 ("one day is with the Lord as a
+    thousand years"), so the Quran matches the New Testament use, not only the
+    Psalm.
+  scholarship: [reynolds2018]

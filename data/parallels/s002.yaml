@@ -1,0 +1,426 @@
+- id: q002-030-angels-object-to-adam
+  quran: "2:30"
+  title: '"I will place a vicegerent on earth." The angels object, "Will You place one who will cause corruption and shed blood?"'
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 1:26
+    - corpus: genesis_rabbah
+      ref: Genesis Rabbah 8:5
+      quote: '"Kindness said: ''Let him be created, as he performs acts of kindness.''" ... "Truth said: ''Let him not be created, as he is all full of lies.''" "Peace said: ''Let him not be created, as he is all full of discord.''"'
+      quote_kind: excerpt
+      translation: The Sefaria Midrash Rabbah, 2022
+      url: https://www.sefaria.org/Bereshit_Rabbah.8.5
+    - corpus: bavli
+      ref: Sanhedrin 38b
+      quote: '"If you agree, let us fashion a person in our image." ... "Master of the Universe, what are the actions of this person You suggest to create?"'
+      quote_kind: excerpt
+      translation: William Davidson Edition (Sefaria)
+      url: https://www.sefaria.org/Sanhedrin.38b
+  note: >
+    The plural "let us make man" (Gen 1:26) led rabbis to imagine God consulting the
+    angels, who objected to creating humans because of their future sins. The
+    Quranic dialogue (God announces, angels protest about bloodshed, God replies "I
+    know what you do not know") follows this rabbinic scene closely. Geiger's
+    classic example.
+  scholarship: [geiger1833, speyer1931, reynolds2010, reynolds2018]
+- id: q002-031-adam-names-the-animals
+  quran: "2:31-33"
+  title: Adam taught "the names"; the angels cannot name things, Adam can
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Genesis 2:19-20
+    - corpus: genesis_rabbah
+      ref: Genesis Rabbah 17:4
+      quote: '"He brought the animals, the beasts, and the birds before them and said to them: ''What is its name of this one?''" "And they did not know. He passed them before Adam and said to him: ''What is the name of this one?''"'
+      quote_kind: excerpt
+      translation: The Sefaria Midrash Rabbah, 2022
+      url: https://www.sefaria.org/Bereshit_Rabbah.17.4
+  note: >
+    Genesis has Adam naming the animals. The midrash turns it into a contest with the
+    angels, who fail, to prove Adam's superior wisdom, exactly the Quranic sequence
+    (2:31-33). Strong rabbinic parallel from a pre-Islamic midrash.
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q002-034-angels-bow-to-adam
+  quran: "2:34"
+  title: The angels prostrate to Adam, except Iblis, who refuses out of arrogance
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: ot_pseudepigrapha
+      ref: Life of Adam and Eve (Latin Vita) 13-16
+      quote: 'Michael: "Worship the image of God ..." The devil: "I will not worship an inferior and younger being than I."'
+      quote_kind: excerpt
+      translation: Wells/Charles (1913), as commonly reproduced
+    - corpus: syriac_christian
+      ref: Cave of Treasures 2-3
+      quote: The angels bow to Adam; the leader of the lower order refuses and is cast out.
+      quote_kind: paraphrase
+  note: >
+    See 15:26-43. In surah 2 the rabbinic consultation (2:30-33) and the Christian
+    prostration scene (2:34) are joined into one sequence. Reynolds
+    reads this as a deliberate combination of Jewish and Christian anthropology.
+  scholarship: [speyer1931, reynolds2010, reynolds2018]
+- id: q002-054-kill-yourselves
+  quran: "2:54"
+  title: After the calf, Moses commands "kill yourselves" (or "your own")
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Exodus 32:26-28
+  note: >
+    The Levites killing about 3,000 idolaters at Moses' command after the calf is the
+    biblical basis. Exegetes debated whether the Quran means suicide or killing the
+    guilty among them.
+  scholarship: [speyer1931, pregill2020, reynolds2018]
+- id: q002-057-cloud-manna-quails
+  quran: "2:57"
+  title: Shaded with clouds; manna and quails sent down
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Exodus 16:13-15
+    - corpus: tanakh
+      ref: Exodus 13:21
+  note: >
+    Manna (Arabic mann, from Hebrew/Aramaic man) and quails (salwā) come from Exodus
+    16 and Numbers 11. The shading cloud combines the guiding pillar of cloud with the
+    rabbinic "clouds of glory" that protected Israel (Targums; Sukkah 11b).
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q002-058-enter-the-gate-hitta
+  quran: "2:58-59"
+  title: '"Enter the gate bowing and say hiṭṭa"; the wrongdoers changed the word'
+  type: motif
+  confidence: low
+  sources:
+    - corpus: tanakh
+      ref: Numbers 14:40
+  note: >
+    Obscure. Proposals relate hiṭṭa to Hebrew ḥeṭ ("sin", hence "forgiveness") or to
+    "wheat" (Arabic ḥinṭa) in a mocking rabbinic-style wordplay; the "town" to the
+    entry into Canaan. No specific source identified. Low confidence.
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q002-060-twelve-springs
+  quran: "2:60"
+  title: Moses strikes the rock and twelve springs gush out, each tribe knowing its drinking place
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Exodus 17:5-6
+    - corpus: tanakh
+      ref: Exodus 15:27
+  note: >
+    See 7:160. The rock of Exodus 17 is combined with the twelve springs of Elim.
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q002-061-cucumbers-garlic-onions
+  quran: "2:61"
+  title: Israel tires of one food and asks for "herbs, cucumbers, garlic, lentils and onions"
+  type: close_wording
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Numbers 11:4-6
+  note: >
+    The Israelites' craving for the vegetables of Egypt, "the cucumbers, and the
+    melons, and the leeks, and the onions, and the garlic", is reproduced almost
+    item by item. One of the most precise verbal parallels with the Pentateuch.
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q002-063-mountain-raised
+  quran: "2:63-64"
+  title: The covenant taken with Mount Sinai raised over Israel
+  type: extra_biblical
+  confidence: high
+  sources:
+    - corpus: bavli
+      ref: Shabbat 88a
+      quote: 'God "overturned the mountain above the Jews like a tub" and said, "If you accept the Torah, excellent, and if not, there will be your burial."'
+      quote_kind: excerpt
+      translation: William Davidson Edition (Sefaria)
+      url: https://www.sefaria.org/Shabbat.88a
+  note: >
+    See 7:171. Repeated at 2:93 and 4:154.
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q002-067-the-heifer
+  quran: "2:67-73"
+  title: Israel told to slaughter a cow of a particular colour; part of it struck on a murdered man reveals the killer
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Numbers 19:2
+    - corpus: tanakh
+      ref: Deuteronomy 21:1-9
+  note: >
+    The surah's namesake fuses two Torah rites: the flawless red heifer "on which no
+    yoke has come" (Num 19:2; cf. 2:71 "not trained to plough") and the heifer killed
+    to atone for an unsolved murder (Deut 21:1-9). In the Quran the murdered man is
+    revived to name his killer. Israel's haggling questions mirror rabbinic
+    discussion of the heifer's qualifications (Mishnah Parah).
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q002-093-hear-and-disobey-drank-calf
+  quran: "2:93"
+  title: '"We hear and we disobey" (samiʿnā wa-ʿaṣaynā); the calf was made to soak into their hearts'
+  type: close_wording
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Deuteronomy 5:27
+    - corpus: tanakh
+      ref: Exodus 24:7
+    - corpus: tanakh
+      ref: Exodus 32:20
+    - corpus: bavli
+      ref: Avodah Zarah 44a
+      quote: '"Moses ground up the calf in order to compel the people to drink, to cause the guilty parties to die."'
+      quote_kind: excerpt
+      translation: William Davidson Edition (Sefaria)
+      url: https://www.sefaria.org/Avodah_Zarah.44a
+  note: >
+    Israel's covenant formula "we will hear and do" (Deut 5:27; Exod 24:7 naʿaseh
+    ve-nishmaʿ) is parodied as "we hear and disobey". Geiger suggested a pun on
+    Hebrew ʿasinū ("we did") / Arabic ʿaṣaynā ("we disobeyed"). Moses making Israel
+    drink the ground calf (Exod 32:20) was read in the Talmud as an ordeal, like the
+    water of the suspected wife. The Quran's "they were made to drink the calf into
+    their hearts" depends on that verse. Also 4:46, 5:7.
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q002-102-harut-and-marut
+  quran: "2:102"
+  title: Two angels in Babylon, Harut and Marut, teach magic; the devils' lies about Solomon
+  type: extra_biblical
+  confidence: medium
+  sources:
+    - corpus: ot_pseudepigrapha
+      ref: 1 Enoch 6-8
+      quote: >
+        The fallen Watchers led by Shemihazah descend, take human wives, and teach
+        humans enchantments, root-cuttings, sorcery and astrology; Azazel teaches the
+        making of weapons and cosmetics.
+      quote_kind: paraphrase
+      date_note: Book of the Watchers c. 3rd c. BCE
+  note: >
+    Two angels who come down and teach forbidden arts recall the Watchers of 1 Enoch,
+    especially the later Jewish pair Shemhazai and Azael. The Muslim exegetical
+    expansion (the angels tempted by a woman, Zuhra/Venus) is even closer to the
+    medieval Midrash of Shemhazai and Azael, which is post-Quranic. The names
+    Hārūt and Mārūt are generally derived from the Zoroastrian Haurvatāt and
+    Ameretāt (Avestan beneficent immortals), a rare Iranian element. The claim that
+    Solomon practised sorcery reflects the Solomon-magic tradition (Testament of
+    Solomon).
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q002-124-abraham-tested
+  quran: "2:124"
+  title: Abraham tested by his Lord "with words (commands)" which he fulfilled
+  type: extra_biblical
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: Genesis 22:1
+    - corpus: mishnah
+      ref: Mishnah Avot 5:3
+      quote: With ten trials was Abraham our father tested, and he withstood them all.
+      quote_kind: paraphrase
+      url: https://www.sefaria.org/Pirkei_Avot.5.3
+  note: >
+    "God tested Abraham" (Gen 22:1) became the rabbinic theme of Abraham's ten
+    trials (Avot 5:3; Jubilees 17:17 counts them too). Muslim exegetes likewise
+    enumerated the "words" as a series of trials or commands. Medium because the
+    Quranic phrase is brief.
+  scholarship: [geiger1833, lowin2006, reynolds2018]
+- id: q002-187-white-thread-black-thread
+  quran: "2:187"
+  title: Eat and drink "until the white thread of dawn becomes distinct from the black thread"
+  type: legal
+  confidence: high
+  sources:
+    - corpus: mishnah
+      ref: Mishnah Berakhot 1:2
+      quote: '"From when does one recite Shema in the morning? From when a person can distinguish between sky-blue [tekhelet] and white."'
+      quote_kind: verbatim
+      translation: William Davidson Edition (Sefaria)
+      url: https://www.sefaria.org/Mishnah_Berakhot.1.2
+  note: >
+    Both fix the start of a daily religious obligation by when one can
+    distinguish two colours, threads in the Mishnah's case (the blue and white
+    threads of the ṣiṣit fringes, as the Talmud explains). Geiger saw this as a
+    direct borrowing of rabbinic legal method. The ḥadīth in which a companion
+    literally puts black and white threads under his pillow shows the image was
+    taken concretely.
+  scholarship: [geiger1833, zellentin2013, reynolds2018]
+- id: q002-222-menstruation
+  quran: "2:222"
+  title: Keep away from women during menstruation until they are purified
+  type: legal
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Leviticus 15:19-24
+    - corpus: tanakh
+      ref: Leviticus 18:19
+  note: >
+    The menstrual taboo on intercourse matches Leviticus 18:19 and 15:19-24 (niddah).
+    The Quran's rule is milder than the Levitical one (no general impurity of
+    touch). Zellentin argues it is closer to the Christian Didascalia's debate about
+    whether menstruants are impure.
+  scholarship: [zellentin2013, reynolds2018]
+- id: q002-243-thousands-die-and-revive
+  quran: "2:243"
+  title: Thousands who left their homes fearing death; God said "Die" and then revived them
+  type: extra_biblical
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: Ezekiel 37:1-10
+    - corpus: bavli
+      ref: Sanhedrin 92b
+      quote: The dead whom Ezekiel revived were Ephraimites who had left Egypt before the appointed time and were killed.
+      quote_kind: paraphrase
+      url: https://www.sefaria.org/Sanhedrin.92b
+  note: >
+    Tafsir connects this verse with Ezekiel's valley of dry bones, and the Talmud
+    identifies the dead as Ephraimites who fled Egypt early. The verse itself is
+    allusive, so medium.
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q002-246-saul-made-king
+  quran: "2:246-248"
+  title: Israel asks a prophet for a king; Talut (Saul) chosen for his stature; the Ark returns with the sakina
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: 1 Samuel 8:4-7
+    - corpus: tanakh
+      ref: 1 Samuel 10:23-24
+    - corpus: tanakh
+      ref: 1 Samuel 6:10-14
+  note: >
+    The request for a king, the objection to Saul, his height and the return of the
+    Ark (tābūt) follow 1 Samuel. Sakīna is the Hebrew/Aramaic shekhina, the rabbinic
+    term for God's indwelling presence associated with the Ark. That is a clear
+    linguistic borrowing.
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q002-249-drinking-test-at-river
+  quran: "2:249"
+  title: Talut's army tested by drinking from a river; only those who drink from the hand go on
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Judges 7:4-7
+  note: >
+    This is Gideon's selection of his 300 men by how they drink, transferred to Saul.
+    It is a clear example of biblical figures merging, comparable to Haman with
+    Pharaoh and Miriam with Mary.
+  scholarship: [geiger1833, speyer1931, reynolds2018]
+- id: q002-251-david-kills-goliath
+  quran: "2:250-251"
+  title: '"David killed Goliath (Jalut)"'
+  type: narrative
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: 1 Samuel 17:49-51
+  note: >
+    The Philistine champion killed by the young David. The Arabic Jālūt matches Ṭālūt
+    (Saul) in rhyme.
+  scholarship: [speyer1931, reynolds2018]
+- id: q002-255-no-slumber-nor-sleep
+  quran: "2:255"
+  title: '"Neither drowsiness overtakes Him nor sleep" (Throne Verse)'
+  type: close_wording
+  confidence: high
+  sources:
+    - corpus: tanakh
+      ref: Psalm 121:4
+  note: >
+    "He who keeps Israel will neither slumber nor sleep." The Quran keeps the
+    psalm's pair of synonyms (Arabic sina / nawm ≈ Hebrew yanum / yishan). The
+    Throne Verse as a whole is a hymn in the psalmic style.
+  scholarship: [reynolds2018, neuwirth2010]
+- id: q002-258-abraham-disputes-with-king
+  quran: "2:258"
+  title: Abraham disputes with a king who claims to give life and death; "make the sun rise from the west"
+  type: extra_biblical
+  confidence: medium
+  sources:
+    - corpus: genesis_rabbah
+      ref: Genesis Rabbah 38:13
+      quote: >
+        Nimrod tells Abraham to worship fire; Abraham answers that water is greater,
+        then clouds, then wind, then man, until Nimrod casts him into the furnace.
+      quote_kind: paraphrase
+      url: https://www.sefaria.org/Bereshit_Rabbah.38.13
+  note: >
+    The unnamed king is identified in tafsir as Nimrod, as in the midrash. Both
+    stage a reductio debate about cosmic power between Abraham and a tyrant. The
+    argument differs (the sun from the west versus the chain of elements), so medium.
+  scholarship: [geiger1833, lowin2006, reynolds2018]
+- id: q002-259-man-asleep-hundred-years
+  quran: "2:259"
+  title: A man passing a ruined town is made to die 100 years and revived; his food has not spoiled; the bones of his donkey are clothed with flesh
+  type: extra_biblical
+  confidence: medium
+  sources:
+    - corpus: ot_pseudepigrapha
+      ref: 4 Baruch (Paralipomena of Jeremiah) 5
+      quote: >
+        Abimelech, sent out of Jerusalem to fetch figs before its destruction, falls
+        asleep and sleeps 66 years. When he wakes, the figs in his basket are still
+        fresh, and he does not recognise the ruined city.
+      quote_kind: paraphrase
+      date_note: 4 Baruch c. 2nd c. CE
+    - corpus: tanakh
+      ref: Ezekiel 37:6-8
+    - corpus: bavli
+      ref: Taanit 23a
+      quote: '"A cliff formed around him, and he disappeared from sight and slept for seventy years." ... "he saw that his donkey had sired several herds."'
+      quote_kind: excerpt
+      translation: William Davidson Edition (Sefaria)
+      url: https://www.sefaria.org/Taanit.23a
+  note: >
+    Three strands are combined. From 4 Baruch: the long sleep at the destroyed city
+    (Jerusalem, as tafsir also says) with food that stays fresh. From the Talmud's
+    Ḥoni: the sleeper and his donkey. From Ezekiel 37: bones reassembled and
+    clothed with flesh. Muslim exegesis names the man ʿUzayr (Ezra) or Jeremiah,
+    the same figures who appear in the Jewish and Christian versions.
+  scholarship: [speyer1931, reynolds2018]
+- id: q002-260-abraham-four-birds
+  quran: "2:260"
+  title: Abraham asks to see how God revives the dead; told to cut up four birds and call them
+  type: extra_biblical
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: Genesis 15:9-11
+    - corpus: ot_pseudepigrapha
+      ref: Apocalypse of Abraham 12-15
+      quote: Abraham divides the sacrificial animals, but the birds he leaves undivided become the means by which he and the angel ascend.
+      quote_kind: paraphrase
+  note: >
+    The covenant between the pieces in Genesis 15 involves dividing animals and
+    birds, with birds of prey descending on the carcasses. The Quran turns this into
+    a demonstration of resurrection. The link to Genesis 15 is widely accepted;
+    the rest is Quranic.
+  scholarship: [speyer1931, reynolds2018]
+- id: q002-275-usury
+  quran: "2:275-280"
+  title: Usury (ribā) forbidden; grant time to a debtor in difficulty
+  type: legal
+  confidence: medium
+  sources:
+    - corpus: tanakh
+      ref: Exodus 22:25
+    - corpus: tanakh
+      ref: Deuteronomy 23:19-20
+    - corpus: tanakh
+      ref: Deuteronomy 15:1-2
+  note: >
+    The ban on interest and the remission of debts for the needy are Torah law. The
+    Quran (4:161) explicitly says the Jews were forbidden usury and took it anyway.
+    The principle is widespread (also in Christian canon law), so medium.
+  scholarship: [zellentin2013, reynolds2018]
